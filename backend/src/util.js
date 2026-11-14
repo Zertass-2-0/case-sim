@@ -30,6 +30,13 @@ function pickWeighted(items) {
   return items[items.length - 1];
 }
 
+// "7" -> 7. Anything else (abc, 0, -1, 1.5, bigger than a PostgreSQL INTEGER) -> 400.
+function parseId(value, name = "id") {
+  if (typeof value !== "string" || !/^\d+$/.test(value) || Number(value) < 1 || Number(value) > 2147483647)
+    throw new HttpError(400, `${name} must be a positive integer`);
+  return Number(value);
+}
+
 function parseIds(value, { exactly, max = 100 } = {}) {
   if (!Array.isArray(value) || value.length === 0) throw new HttpError(400, "ids must be a non-empty array");
   const ids = value.map(Number);
@@ -40,4 +47,4 @@ function parseIds(value, { exactly, max = 100 } = {}) {
   return ids;
 }
 
-module.exports = { HttpError, wrap, randomFloatBetween, pickWeighted, parseIds };
+module.exports = { HttpError, wrap, randomFloatBetween, pickWeighted, parseId, parseIds };

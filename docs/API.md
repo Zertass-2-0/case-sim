@@ -91,6 +91,13 @@ Body: the same full object as for create (PUT replaces all editable fields).
 `200` → updated `<skin>`. Errors: `400`, `403`, `404`.
 Items that players already own keep their float; only the skin template changes.
 
+### `PATCH /api/skins/:id` : partial update (**admin**)
+Body: any non-empty subset of `name`, `rarity`, `image_url`, `min_float`, `max_float`; fields that are not sent keep their value. The resulting skin goes through the same validation as `PUT`.
+```json
+{ "name": "Renamed | Skin" }
+```
+`200` → updated `<skin>`. Errors: `400` (empty body, unknown field, invalid value, resulting min_float > max_float), `403` not admin, `404` unknown id.
+
 ### `DELETE /api/skins/:id` : delete (**admin**)
 `204` (empty body). Errors: `403`, `404`, `409` if some player owns an item of this skin.
 
@@ -121,6 +128,38 @@ Body: `{ "ids": [15, 16] }` (inventory item ids, 1-100, no duplicates, must be y
 
 ### `GET /api/leaderboard`
 `200` → `{ "cleanest": [ { float, name, image_url, color, nick } ], "richest": [ { nick, balance, items } ] }` (top 10 each).
+
+## Related data (parent → children)
+
+Endpoints that return the rows linked to one parent. An existing parent with no children gives `200` and `[]`; an unknown parent gives `404`. A malformed id (not a positive integer) gives `400`.
+
+| Relationship | Endpoint |
+|---|---|
+| rarity → skins (one-to-many) | `GET /api/rarities/:id/skins` |
+| case → skins (many-to-many) | `GET /api/cases/:id/skins` |
+| skin → cases (many-to-many, other direction) | `GET /api/skins/:id/cases` |
+| user → inventory (one-to-many) | `GET /api/users/:id/inventory` |
+
+### `GET /api/rarities`
+`200` → `[ { "id": 1, "code": "rarity_rare_weapon", "name": "Mil-Spec", "color": "#4b69ff", "tier": 1, "drop_weight": 7992, "base_price": 20 }, ... ]`, lowest tier first. The `id` is used by the next endpoint.
+
+### `GET /api/rarities/:id/skins`
+Path parameter `id`: rarity id (integer).
+`200` → `[ <skin>, ... ]` (same `<skin>` shape as in the Skins section), sorted by name. Errors: `400` invalid id, `404` unknown rarity.
+
+### `GET /api/cases/:id/skins`
+Path parameter `id`: case id (integer).
+`200` → `[ <skin>, ... ]`, rarest first. (Drop chances are on `GET /api/cases/:id`.) Errors: `400`, `404` unknown case.
+
+### `GET /api/skins/:id/cases`
+Path parameter `id`: skin id (e.g. `skin-bc677a3996cc`).
+`200` → `[ { "id": 1, "name": "Huntsman Weapon Case", "image_url": "...", "price": 100 }, ... ]`: the cases this skin can drop from. Error: `404` unknown skin.
+
+### `GET /api/users/:id/inventory`
+Path parameter `id`: user id (integer; yours is in `GET /api/me`). Allowed for the player himself and for admins.
+`200` → array of items, newest first (same item shape as `GET /api/inventory`). Errors: `400` invalid id, `403` someone else's inventory (non-admin), `404` unknown user (admin only sees this, others get `403` first).
+
+---
 
 ## Trade-up contracts
 
@@ -159,4 +198,4 @@ Body: `{ "nick": "player_1", "skinId": "skin-...", "float": 0.5 }` (`float` opti
 
 ## Postman
 
-Import `postman/CaseSim.postman_collection.json` and `postman/CaseSim.postman_environment.json`, select the environment, put `ADMIN_PASSWORD` from your `.env` into the `adminPassword` variable, then run the collection (Runner) top to bottom. Every request has tests; the folder "2. Skins (CRUD)" is the Midterm resource.
+Import `postman/CaseSim.postman_collection.json` and `postman/CaseSim.postman_environment.json`, select the environment, put `ADMIN_PASSWORD` from your `.env` into the `adminPassword` variable, then run the collection (Runner) top to bottom. Every request has tests; the folder "2. Skins (CRUD)" is the main REST resource and "6. Related data" covers the parent → children endpoints.

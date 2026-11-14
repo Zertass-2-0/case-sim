@@ -118,17 +118,44 @@ router.post(
   })
 );
 
+// Writes already validated values (from parseSkinBody) into the row; returns how many rows matched.
+async function updateSkin(id, s) {
+  const result = await pool.query(
+    "UPDATE skins SET name = $1, rarity_id = $2, image_url = $3, min_float = $4, max_float = $5 WHERE id = $6",
+    [s.name, s.rarityId, s.image_url, s.min, s.max, id]
+  );
+  return result.rowCount;
+}
+
 // UPDATE  PUT /api/skins/:id   (admin) - replaces all editable fields
 router.put(
   "/:id",
   requireAdmin,
   wrap(async (req, res) => {
     const s = await parseSkinBody(req.body);
-    const result = await pool.query(
-      "UPDATE skins SET name = $1, rarity_id = $2, image_url = $3, min_float = $4, max_float = $5 WHERE id = $6",
-      [s.name, s.rarityId, s.image_url, s.min, s.max, req.params.id]
-    );
-    if (result.rowCount === 0) throw new HttpError(404, "Skin not found");
+    if ((await updateSkin(req.params.id, s)) === 0) throw new HttpError(404, "Skin not found");
+    res.json(await findSkin(req.params.id));
+  })
+);
+
+// PARTIAL UPDATE  PATCH /api/skins/:id   (admin) - only the fields that are sent change.
+// Trick: overlay the sent fields on the current skin and run the full validation on the result,
+// so PATCH and PUT can never disagree about what a valid skin is.
+const EDITABLE = ["name", "rarity", "image_url", "min_float", "max_float"];
+router.patch(
+  "/:id",
+  requireAdmin,
+  wrap(async (req, res) => {
+    const body = req.body;
+    if (body === null || typeof body !== "object" || Array.isArray(body)) throw new HttpError(400, "Request body must be a JSON object");
+    const keys = Object.keys(body);
+    const unknown = keys.filter((k) => !EDITABLE.includes(k));
+    if (unknown.length) throw new HttpError(400, `Unknown field(s): ${unknown.join(", ")}. Allowed: ${EDITABLE.join(", ")}`);
+    if (keys.length === 0) throw new HttpError(400, `Send at least one of: ${EDITABLE.join(", ")}`);
+
+    const current = await findSkin(req.params.id);
+    const s = await parseSkinBody({ ...current, ...body });
+    await updateSkin(req.params.id, s);
     res.json(await findSkin(req.params.id));
   })
 );
@@ -146,4 +173,4 @@ router.delete(
   })
 );
 
-module.exports = { router };
+module.exports = { router, SELECT_SKIN };

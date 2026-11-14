@@ -6,6 +6,7 @@ const auth = require("./auth");
 const game = require("./game");
 const admin = require("./admin");
 const skins = require("./skins");
+const related = require("./related");
 const { wrap } = require("./util");
 
 const app = express();
@@ -26,7 +27,7 @@ app.use("/api/auth", auth.router);
 
 app.get("/api/me", auth.requireAuth, (req, res) => res.json(req.user));
 app.use("/api/skins", auth.requireAuth, skins.router);
-app.use("/api", auth.requireAuth, game.router);
+app.use("/api", auth.requireAuth, game.router, related.router);
 app.use("/api/admin", auth.requireAuth, auth.requireAdmin, admin.router);
 
 app.use("/api", (_req, res) => res.status(404).json({ error: "Not found" }));
