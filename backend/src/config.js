@@ -19,6 +19,7 @@ module.exports = {
   },
   jwtSecret: required("JWT_SECRET"),
   startingBalance: Number(process.env.STARTING_BALANCE || 1000),
+  demoPassword: process.env.DEMO_PASSWORD || "",
   admin: {
     nick: process.env.ADMIN_NICK || "",
     password: process.env.ADMIN_PASSWORD || "",

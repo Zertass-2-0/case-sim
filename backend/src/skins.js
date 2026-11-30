@@ -1,13 +1,15 @@
 const crypto = require("crypto");
 const express = require("express");
 const { pool } = require("./db");
-const { requireAdmin } = require("./auth");
+const { requireAuth, requireAdmin } = require("./auth");
 const { HttpError, wrap } = require("./util");
+const { checkPatchBody } = require("./validate");
 
 // REST resource "skins": list, get by id, create, update, delete.
-// Reading is open to every logged-in player, writing is for admins only.
-// server.js mounts this router at /api/skins and puts requireAuth in front of it.
+// Reading is PUBLIC, every change needs a logged-in admin.
+// server.js mounts this router at /api/skins.
 const router = express.Router();
+const adminOnly = [requireAuth, requireAdmin];
 
 // A skin together with the readable data of its rarity (one JOIN instead of two requests).
 const SELECT_SKIN = `SELECT s.id, s.name, s.image_url, s.min_float, s.max_float,
@@ -49,8 +51,10 @@ async function parseSkinBody(body) {
   const max = parseFloatField(max_float, "max_float");
   if (Number(min) > Number(max)) throw new HttpError(400, "min_float can't be greater than max_float");
 
-  const { rows } = await pool.query("SELECT id FROM rarities WHERE code = $1", [rarity]);
+  const { rows } = await pool.query("SELECT id, tier FROM rarities WHERE code = $1", [rarity]);
   if (!rows[0]) throw new HttpError(400, `Unknown rarity "${rarity}"`);
+  // reference grades have no tier, price or drop weight, so a skin with one would break cases and prices
+  if (rows[0].tier === null) throw new HttpError(400, `Rarity "${rarity}" is reference-only and can't be given to a skin`);
 
   return { name: name.trim(), rarityId: rows[0].id, image_url, min, max };
 }
@@ -105,7 +109,7 @@ router.get(
 // CREATE  POST /api/skins   (admin)
 router.post(
   "/",
-  requireAdmin,
+  adminOnly,
   wrap(async (req, res) => {
     const s = await parseSkinBody(req.body);
     // The id is made on the server, same format as the seeded skins: skin-<12 hex characters>.
@@ -130,7 +134,7 @@ async function updateSkin(id, s) {
 // UPDATE  PUT /api/skins/:id   (admin) - replaces all editable fields
 router.put(
   "/:id",
-  requireAdmin,
+  adminOnly,
   wrap(async (req, res) => {
     const s = await parseSkinBody(req.body);
     if ((await updateSkin(req.params.id, s)) === 0) throw new HttpError(404, "Skin not found");
@@ -144,14 +148,9 @@ router.put(
 const EDITABLE = ["name", "rarity", "image_url", "min_float", "max_float"];
 router.patch(
   "/:id",
-  requireAdmin,
+  adminOnly,
   wrap(async (req, res) => {
-    const body = req.body;
-    if (body === null || typeof body !== "object" || Array.isArray(body)) throw new HttpError(400, "Request body must be a JSON object");
-    const keys = Object.keys(body);
-    const unknown = keys.filter((k) => !EDITABLE.includes(k));
-    if (unknown.length) throw new HttpError(400, `Unknown field(s): ${unknown.join(", ")}. Allowed: ${EDITABLE.join(", ")}`);
-    if (keys.length === 0) throw new HttpError(400, `Send at least one of: ${EDITABLE.join(", ")}`);
+    const body = checkPatchBody(req.body, EDITABLE);
 
     const current = await findSkin(req.params.id);
     const s = await parseSkinBody({ ...current, ...body });
@@ -165,7 +164,7 @@ router.patch(
 // error 23503 and the central error handler in server.js turns it into "409 Conflict".
 router.delete(
   "/:id",
-  requireAdmin,
+  adminOnly,
   wrap(async (req, res) => {
     const result = await pool.query("DELETE FROM skins WHERE id = $1", [req.params.id]);
     if (result.rowCount === 0) throw new HttpError(404, "Skin not found");

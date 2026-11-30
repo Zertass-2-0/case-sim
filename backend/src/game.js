@@ -39,56 +39,6 @@ const ITEM_JOINS = `FROM inventory i JOIN skins s ON s.id = i.skin_id JOIN rarit
 
 // ---------- cases ----------
 
-router.get(
-  "/cases",
-  wrap(async (req, res) => {
-    const { rows } = await pool.query(
-      `SELECT c.id, c.name, c.image_url, c.price,
-              COALESCE(uc.qty, 0) AS owned,
-              (SELECT count(*)::int FROM case_skins cs WHERE cs.case_id = c.id) AS skin_count
-       FROM cases c
-       LEFT JOIN user_cases uc ON uc.case_id = c.id AND uc.user_id = $1
-       ORDER BY c.id`,
-      [req.user.id]
-    );
-    res.json(rows);
-  })
-);
-
-// Contents of one case with the drop chance of every skin.
-router.get(
-  "/cases/:id",
-  wrap(async (req, res) => {
-    const { rows: caseRows } = await pool.query("SELECT id, name, image_url, price FROM cases WHERE id = $1", [
-      Number(req.params.id) || 0,
-    ]);
-    if (!caseRows[0]) throw new HttpError(404, "Case not found");
-    const { rows: skins } = await pool.query(
-      `SELECT s.id, s.name, s.image_url, s.min_float, s.max_float,
-              r.name AS rarity_name, r.color, r.tier, r.drop_weight
-       FROM case_skins cs JOIN skins s ON s.id = cs.skin_id JOIN rarities r ON r.id = s.rarity_id
-       WHERE cs.case_id = $1
-       ORDER BY r.tier DESC, s.name`,
-      [caseRows[0].id]
-    );
-    // chance = (rarity weight / sum of weights of the rarities PRESENT in this case) / skins of that rarity
-    const weightByTier = new Map();
-    const countByTier = new Map();
-    for (const s of skins) {
-      weightByTier.set(s.tier, s.drop_weight);
-      countByTier.set(s.tier, (countByTier.get(s.tier) || 0) + 1);
-    }
-    const totalWeight = [...weightByTier.values()].reduce((a, b) => a + b, 0);
-    res.json({
-      ...caseRows[0],
-      skins: skins.map((s) => ({
-        ...s,
-        chance: weightByTier.get(s.tier) / totalWeight / countByTier.get(s.tier),
-      })),
-    });
-  })
-);
-
 // Open a case. Uses an owned (e.g. admin-granted) case first, otherwise pays the price.
 // The whole thing is ONE transaction: payment, draw and item creation succeed or fail together.
 router.post(
@@ -123,6 +73,8 @@ router.post(
          WHERE cs.case_id = $1`,
         [caseId]
       );
+      // an admin can create a case and not fill it yet; throwing rolls the payment back
+      if (pool_.length === 0) throw new HttpError(409, "This case has no skins yet");
       // step 1: choose a rarity by its weight, step 2: choose a skin of that rarity uniformly
       const tiers = new Map();
       for (const s of pool_) {

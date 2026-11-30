@@ -4,13 +4,13 @@ Base URL (local): `http://localhost:3000` (the port is `APP_PORT` from `.env`). 
 
 ## Conventions
 
-**Authentication.** Everything except `/api/health`, `/api/auth/register` and `/api/auth/login` needs the header
+**Authentication.** `GET` requests of the catalog are **public**: `/api/cases`, `/api/skins`, `/api/rarities`, each by id, and `/api/rarities/:id/skins`, `/api/cases/:id/skins`, `/api/skins/:id/cases`. So are `/api/health`, `/api/auth/register` and `/api/auth/login`. **Everything else, including every `POST`, `PUT`, `PATCH` and `DELETE` (except register and login), needs the header**
 
 ```
 Authorization: Bearer <token>
 ```
 
-The token is returned by register/login and is valid for 7 days. Endpoints marked **admin** also require `is_admin = true`.
+The token is returned by register/login, is valid for 7 days and stops working when the password is changed. On a public endpoint you may send it too (`owned` in cases then shows your cases); an invalid token is answered with `401` there as well. Endpoints marked **admin** also require `is_admin = true`.
 
 **Errors.** Every error has the same shape: `{ "error": "human readable message" }`.
 
@@ -45,8 +45,32 @@ Errors: `400` invalid nick/password, `409` nick already taken.
 Body: `{ "nick": "player_1", "password": "secret123" }`
 `200` → same shape as register. Error: `401` wrong nick or password.
 
+---
+
+## My account
+
+The user id always comes from the token, so these endpoints only ever touch your own data.
+
 ### `GET /api/me`
-`200` → `{ "id": 3, "nick": "player_1", "balance": "1000", "is_admin": false }`
+`200` → `{ "id": 3, "nick": "player_1", "balance": "1000", "is_admin": false, "created_at": "...", "profile": { "bio": "", "avatar_url": "", "updated_at": "..." } }`
+
+### `PATCH /api/me` : change username
+Body: `{ "nick": "new_name" }` (same rules as at sign-up; no other field is accepted).
+`200` → same shape as `GET /api/me`. Errors: `400`, `409` nick already taken. The token stays valid.
+
+### `PUT /api/me/password` : change password
+Body: `{ "current_password": "...", "new_password": "..." }` (new: 6-72 characters, different from the current one).
+`200` → `{ "token": "..." }`. All older tokens stop working, so the client must store this new one. Errors: `400` wrong current password or invalid new one (deliberately not `401`).
+
+### Profile (one-to-one with the user)
+Every user has exactly one profile, created at sign-up, so there is no `POST`.
+
+| Method | Path | Body | Answer |
+|---|---|---|---|
+| GET | `/api/me/profile` | | `200` `{ "user_id", "bio", "avatar_url", "updated_at" }` |
+| PUT | `/api/me/profile` | `bio` (0-500 chars) and `avatar_url` (http(s) URL or `""`) | `200` profile |
+| PATCH | `/api/me/profile` | any of the two | `200` profile |
+| DELETE | `/api/me/profile` | | `204`; clears both fields, the row stays |
 
 ---
 
@@ -68,6 +92,8 @@ A skin is a weapon design that can drop from cases.
 ```
 
 Rarity codes: `rarity_rare_weapon` (tier 1), `rarity_mythical_weapon` (2), `rarity_legendary_weapon` (3), `rarity_ancient_weapon` (4).
+
+`GET /api/rarities` also returns reference grades (Consumer, Industrial, Contraband and the agent grades). Each rarity has `item_type` (`weapon` or `agent`); reference grades have `tier`, `drop_weight` and `base_price` set to `null`, and using one in `POST`/`PUT`/`PATCH /api/skins` answers `400`.
 
 ### `GET /api/skins` : list
 Query parameters (all optional): `rarity` (rarity code), `q` (part of the name, case-insensitive), `limit` (1-100, default 20), `offset` (default 0).
@@ -105,16 +131,29 @@ Body: any non-empty subset of `name`, `rarity`, `image_url`, `min_float`, `max_f
 
 ## Cases and inventory
 
-### `GET /api/cases`
-`200` → `[ { "id": 1, "name": "Huntsman Weapon Case", "image_url": "...", "price": 100, "owned": 0, "skin_count": 20 }, ... ]` (`owned` = unopened cases this player holds).
+### `GET /api/cases` : list (public)
+`200` → `[ { "id": 1, "name": "Huntsman Weapon Case", "image_url": "...", "price": 80, "owned": 0, "skin_count": 15 }, ... ]` (`owned` = unopened cases you hold, `0` for a guest).
 
-### `GET /api/cases/:id`
-`200` → the case plus `skins: [ { id, name, image_url, min_float, max_float, rarity_name, color, tier, drop_weight, chance }, ... ]` where `chance` is the drop probability (0..1). Error: `404`.
+### `GET /api/cases/:id` : get by id (public)
+`200` → the case plus `skins: [ { id, name, image_url, min_float, max_float, rarity_name, color, tier, drop_weight, chance }, ... ]` where `chance` is the drop probability (0..1). Errors: `400` invalid id, `404`.
+
+### Case management (**admin**)
+
+| Method | Path | Body | Answer |
+|---|---|---|---|
+| POST | `/api/cases` | `name` (1-100, unique), `image_url`, `price` (1-1000000) | `201` + `Location`, the new empty case |
+| PUT | `/api/cases/:id` | all three fields | `200` case |
+| PATCH | `/api/cases/:id` | any of the three | `200` case |
+| DELETE | `/api/cases/:id` | | `204`; `409` while players own unopened copies |
+| PUT | `/api/cases/:id/skins/:skinId` | | `200` case; adds the skin, repeating changes nothing |
+| DELETE | `/api/cases/:id/skins/:skinId` | | `204`; removes only the link; `404` if not linked |
+
+Common errors: `400`, `401`, `403`, `404`, `409` duplicate name.
 
 ### `POST /api/cases/:id/open`
 Opens a case: uses an owned one first, otherwise pays its price. No body.
 `201` → `{ "item": { id, skin_id, name, image_url, rarity, rarity_tier, color, float, wear, special, price, source, acquired_at }, "paid": 100, "free_open": false, "balance": "900" }`
-Errors: `402` not enough coins, `404`.
+Errors: `402` not enough coins, `404`, `409` the case has no skins yet.
 
 ### `GET /api/inventory`
 `200` → array of items (same item shape as above), newest first.
@@ -140,8 +179,22 @@ Endpoints that return the rows linked to one parent. An existing parent with no 
 | skin → cases (many-to-many, other direction) | `GET /api/skins/:id/cases` |
 | user → inventory (one-to-many) | `GET /api/users/:id/inventory` |
 
-### `GET /api/rarities`
-`200` → `[ { "id": 1, "code": "rarity_rare_weapon", "name": "Mil-Spec", "color": "#4b69ff", "tier": 1, "drop_weight": 7992, "base_price": 20 }, ... ]`, lowest tier first. The `id` is used by the next endpoint.
+### `GET /api/rarities` : list (public)
+`200` → `[ { "id": 1, "code": "rarity_rare_weapon", "name": "Mil-Spec", "color": "#4b69ff", "item_type": "weapon", "tier": 1, "drop_weight": 7992, "base_price": 20 }, ... ]`, lowest tier first, reference grades last.
+
+### `GET /api/rarities/:id` : get by id (public)
+`200` → one rarity. Errors: `400`, `404`.
+
+### Rarity management (**admin**)
+
+| Method | Path | Body | Answer |
+|---|---|---|---|
+| POST | `/api/rarities` | all fields below | `201` + `Location` |
+| PUT | `/api/rarities/:id` | all fields below | `200` |
+| PATCH | `/api/rarities/:id` | any of them | `200` |
+| DELETE | `/api/rarities/:id` | | `204`; `409` while skins use it |
+
+Fields: `code` (a-z, 0-9, `_`; unique), `name`, `color` (`#rrggbb`), `item_type` (`weapon` / `agent`), `tier` (1-100, unique), `drop_weight`, `base_price`. The last three are either all numbers (a grade that drops from cases, weapons only) or all `null` (reference grade). `409` also if you try to turn a grade used by skins into a reference one.
 
 ### `GET /api/rarities/:id/skins`
 Path parameter `id`: rarity id (integer).
@@ -198,4 +251,4 @@ Body: `{ "nick": "player_1", "skinId": "skin-...", "float": 0.5 }` (`float` opti
 
 ## Postman
 
-Import `postman/CaseSim.postman_collection.json` and `postman/CaseSim.postman_environment.json`, select the environment, put `ADMIN_PASSWORD` from your `.env` into the `adminPassword` variable, then run the collection (Runner) top to bottom. Every request has tests; the folder "2. Skins (CRUD)" is the main REST resource and "6. Related data" covers the parent → children endpoints.
+Import `postman/CaseSim.postman_collection.json` and `postman/CaseSim.postman_environment.json`, select the environment, put `ADMIN_PASSWORD` from your `.env` into the `adminPassword` variable, then run the collection (Runner) top to bottom. Every request has tests; folders "2", "8" and "9" are the CRUD of skins, cases and rarities, "6" covers the related-data endpoints, "7" public access and "10" the profile, username and password.

@@ -9,7 +9,6 @@ RUN npm ci --omit=dev
 COPY src ./src
 COPY sql ./sql
 COPY data ./data
-COPY public ./public
 
 ENV NODE_ENV=production
 USER node

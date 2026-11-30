@@ -8,7 +8,9 @@ const { HttpError, wrap, parseId } = require("./util");
 //   rarities -> skins   one-to-many
 //   cases    <-> skins  many-to-many (through case_skins), in both directions
 //   users    -> inventory  one-to-many
-// server.js mounts this router at /api behind requireAuth.
+// The catalog routes (publicRouter) are open to guests; a player's inventory (router) needs a login.
+// server.js mounts both at /api.
+const publicRouter = express.Router();
 const router = express.Router();
 
 // Throws 404 if the parent row does not exist, so "no children" (200 + []) differs from "no parent" (404).
@@ -17,17 +19,8 @@ async function mustExist(sql, id, what) {
   if (rowCount === 0) throw new HttpError(404, `${what} not found`);
 }
 
-// all rarities (lowest tier first)
-router.get(
-  "/rarities",
-  wrap(async (_req, res) => {
-    const { rows } = await pool.query("SELECT id, code, name, color, tier, drop_weight, base_price FROM rarities ORDER BY tier");
-    res.json(rows);
-  })
-);
-
 // skins of one rarity
-router.get(
+publicRouter.get(
   "/rarities/:id/skins",
   wrap(async (req, res) => {
     const id = parseId(req.params.id);
@@ -38,7 +31,7 @@ router.get(
 );
 
 // skins that can drop from one case
-router.get(
+publicRouter.get(
   "/cases/:id/skins",
   wrap(async (req, res) => {
     const id = parseId(req.params.id);
@@ -52,7 +45,7 @@ router.get(
 );
 
 // cases that contain one skin (the other direction of the many-to-many link)
-router.get(
+publicRouter.get(
   "/skins/:id/cases",
   wrap(async (req, res) => {
     await mustExist("SELECT 1 FROM skins WHERE id = $1", req.params.id, "Skin");
@@ -82,4 +75,4 @@ router.get(
   })
 );
 
-module.exports = { router };
+module.exports = { publicRouter, router };

@@ -4,6 +4,7 @@
    "code": "rarity_rare_weapon",
    "name": "Mil-Spec",
    "color": "#4b69ff",
+   "item_type": "weapon",
    "tier": 1,
    "drop_weight": 7992,
    "base_price": 20
@@ -12,6 +13,7 @@
    "code": "rarity_mythical_weapon",
    "name": "Restricted",
    "color": "#8847ff",
+   "item_type": "weapon",
    "tier": 2,
    "drop_weight": 1598,
    "base_price": 100
@@ -20,6 +22,7 @@
    "code": "rarity_legendary_weapon",
    "name": "Classified",
    "color": "#d32ce6",
+   "item_type": "weapon",
    "tier": 3,
    "drop_weight": 320,
    "base_price": 500
@@ -28,9 +31,73 @@
    "code": "rarity_ancient_weapon",
    "name": "Covert",
    "color": "#eb4b4b",
+   "item_type": "weapon",
    "tier": 4,
    "drop_weight": 64,
    "base_price": 3000
+  },
+  {
+   "code": "rarity_common_weapon",
+   "name": "Consumer Grade",
+   "color": "#b0c3d9",
+   "item_type": "weapon",
+   "tier": null,
+   "drop_weight": null,
+   "base_price": null
+  },
+  {
+   "code": "rarity_uncommon_weapon",
+   "name": "Industrial Grade",
+   "color": "#5e98d9",
+   "item_type": "weapon",
+   "tier": null,
+   "drop_weight": null,
+   "base_price": null
+  },
+  {
+   "code": "rarity_contraband_weapon",
+   "name": "Contraband",
+   "color": "#e4ae39",
+   "item_type": "weapon",
+   "tier": null,
+   "drop_weight": null,
+   "base_price": null
+  },
+  {
+   "code": "rarity_rare_character",
+   "name": "Distinguished",
+   "color": "#4b69ff",
+   "item_type": "agent",
+   "tier": null,
+   "drop_weight": null,
+   "base_price": null
+  },
+  {
+   "code": "rarity_mythical_character",
+   "name": "Exceptional",
+   "color": "#8847ff",
+   "item_type": "agent",
+   "tier": null,
+   "drop_weight": null,
+   "base_price": null
+  },
+  {
+   "code": "rarity_legendary_character",
+   "name": "Superior",
+   "color": "#d32ce6",
+   "item_type": "agent",
+   "tier": null,
+   "drop_weight": null,
+   "base_price": null
+  },
+  {
+   "code": "rarity_ancient_character",
+   "name": "Master",
+   "color": "#eb4b4b",
+   "item_type": "agent",
+   "tier": null,
+   "drop_weight": null,
+   "base_price": null
   }
  ],
  "cases": [
@@ -39,26 +106,21 @@
    "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XsnXwtmkJjSU91dh8bj35VTqVBP4io_frmxY6qr9OqU0cvbKCGTDk7dys7k-S36yzU114GrRmNaoeSmXaVV0WJp0W6dU5Q_KKWwm",
    "price": 80,
    "skins": [
-    "skin-bc677a3996cc",
-    "skin-6d203a8fcdb1",
-    "skin-011747eede4b",
-    "skin-b0c960e25016",
-    "skin-c98d2c843b36",
-    "skin-84742fb07c2b",
-    "skin-6649e8ef90bf",
-    "skin-b0409a64842e",
-    "skin-47c5420fd212",
+    "skin-b14c9f234bc5",
     "skin-421b4d58b3c3",
     "skin-7cfcd56e9168",
-    "skin-c928639d51cb",
-    "skin-817e4764952b",
-    "skin-148586fd3375",
+    "skin-6649e8ef90bf",
+    "skin-b0c960e25016",
+    "skin-47c5420fd212",
+    "skin-e3516262b49a",
     "skin-196d87753c91",
+    "skin-148586fd3375",
+    "skin-b0409a64842e",
     "skin-bc6a17b8b04c",
-    "skin-a503e5d8d0b7",
+    "skin-6d203a8fcdb1",
+    "skin-bc677a3996cc",
     "skin-6fcc0ba62469",
-    "skin-b14c9f234bc5",
-    "skin-e3516262b49a"
+    "skin-817e4764952b"
    ]
   },
   {
@@ -67,20 +129,20 @@
    "price": 80,
    "skins": [
     "skin-ea4e27f0cd16",
-    "skin-0789e14af0b1",
-    "skin-7698ea25d00a",
-    "skin-4b8851edb204",
-    "skin-fd5699e808a0",
-    "skin-628ddc6f56d0",
     "skin-c97e27944006",
-    "skin-fadb57cf0d51",
     "skin-e2e874d00715",
-    "skin-162f16955942",
+    "skin-7698ea25d00a",
+    "skin-4fa9c490db80",
     "skin-b2a5203033ee",
     "skin-5224ccf55371",
-    "skin-4fa9c490db80",
     "skin-7b1351c2adba",
-    "skin-bb6ba9602776"
+    "skin-bb6ba9602776",
+    "skin-fadb57cf0d51",
+    "skin-0789e14af0b1",
+    "skin-fd5699e808a0",
+    "skin-4b8851edb204",
+    "skin-628ddc6f56d0",
+    "skin-162f16955942"
    ]
   },
   {
@@ -88,23 +150,23 @@
    "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XsnXwtmkJjSU91dh8bj35VTqVBP4io_frHIV7qWvOqE9IqSVWGKVlu8v6eM7Girmxkwl4TnWmIv8J36WagEiCpImQvlK7EclOzxxiQ",
    "price": 100,
    "skins": [
-    "skin-839dad0ad981",
+    "skin-28b915dc6c9c",
     "skin-ea3ddb4cfeb4",
+    "skin-13af73ca7ca5",
     "skin-d19d99db7c52",
+    "skin-ef297140e6ea",
+    "skin-b0c24d905a01",
     "skin-a2c3eeca40db",
+    "skin-4c83a4940ef3",
+    "skin-69c57b0e17a5",
+    "skin-d866f26d9587",
+    "skin-3d5660b8b090",
+    "skin-839dad0ad981",
     "skin-e62659639aba",
     "skin-c367da09c5bb",
-    "skin-13af73ca7ca5",
-    "skin-ef297140e6ea",
-    "skin-69c57b0e17a5",
     "skin-460926660df2",
     "skin-4a49656a91ca",
-    "skin-3932487f357b",
-    "skin-28b915dc6c9c",
-    "skin-b0c24d905a01",
-    "skin-d866f26d9587",
-    "skin-4c83a4940ef3",
-    "skin-3d5660b8b090"
+    "skin-3932487f357b"
    ]
   },
   {
@@ -112,98 +174,178 @@
    "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XsnXwtmkJjSU91dh8bj35VTqVBP4io_fr3AV6aD8O6BpdKKQVmPEwr1zs-c8Tnngl09w52zTmY2sc3jBag8jXpohE_lK7Ede7E2Kfw",
    "price": 100,
    "skins": [
-    "skin-c5816102c9ab",
     "skin-9a7c16468868",
-    "skin-1541026f04e1",
+    "skin-4280698b46ee",
+    "skin-d6cf8565026b",
+    "skin-2a0e222beb58",
+    "skin-c5816102c9ab",
+    "skin-f971772d4996",
     "skin-ea691ab700a8",
+    "skin-8c5b9b7ce9f2",
+    "skin-1541026f04e1",
+    "skin-640691d10403",
     "skin-5c41a3861543",
     "skin-a29bf383aa7d",
     "skin-b37ee36feb54",
-    "skin-d6cf8565026b",
-    "skin-c310cd1bc7ff",
-    "skin-2a0e222beb58",
-    "skin-640691d10403",
-    "skin-b720620ba156",
     "skin-1a044032aec8",
-    "skin-4280698b46ee",
-    "skin-ee5f48068381",
-    "skin-f971772d4996",
-    "skin-8c5b9b7ce9f2"
+    "skin-c310cd1bc7ff",
+    "skin-b720620ba156",
+    "skin-ee5f48068381"
+   ]
+  },
+  {
+   "name": "Clutch Case",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XsnXwtmkJjSU91dh8bj35VTqVBP4io_frHsVtqr8a_dsdKTAWDWVxLgjsrAwHSvgwEQk4m-ByYuqIC2eO1VyD5QiR_lK7EcxQQPYQA",
+   "price": 100,
+   "skins": [
+    "skin-808553c51871",
+    "skin-c41637779316",
+    "skin-906fd7b3b38a",
+    "skin-42a677e4f00a",
+    "skin-52971a3886a2",
+    "skin-87386812a8f9",
+    "skin-e8144faeae9f",
+    "skin-f0063cb51e43",
+    "skin-d11a70424dd7",
+    "skin-cbffebebb7f3",
+    "skin-58651a482529",
+    "skin-85bee1ae1898",
+    "skin-a70d55eb979d",
+    "skin-cb5484f7948e",
+    "skin-a4ca18460f2c",
+    "skin-3901933d5e47",
+    "skin-ae8080ca847c"
+   ]
+  },
+  {
+   "name": "Fracture Case",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XsnXwtmkJjSU91dh8bj35VTqVBP4io_fr3QV7aD7OP01IfbGDzPCmbsm4LU5GnvkzUsi4WvUmIqtci_CPQNyApsjE_lK7EfrhW545A",
+   "price": 100,
+   "skins": [
+    "skin-dfd42a079f44",
+    "skin-aba458e888aa",
+    "skin-32a30647e564",
+    "skin-736275bed39d",
+    "skin-6e390882e9a0",
+    "skin-d45805538999",
+    "skin-1e9229953491",
+    "skin-c16825526581",
+    "skin-0fd1ba0e61e0",
+    "skin-527de8ce168e",
+    "skin-2c80164190d1",
+    "skin-94b035806a51",
+    "skin-7e9cf6e60b9f",
+    "skin-d4fffad08ab6",
+    "skin-4bcbe71aa61d",
+    "skin-609ca5fc7896",
+    "skin-daae504f859c"
+   ]
+  },
+  {
+   "name": "Dreams & Nightmares Case",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XsnXwtmkJjSU91dh8bj35VTqVBP4io_frnIV7Kb5OaU-JqfHDzXFle0u4LY8Gy_kkRgisGzcm4v4J3vDOAQmDMdyRvlK7EcmeCU3yw",
+   "price": 100,
+   "skins": [
+    "skin-405f5570d1f6",
+    "skin-10f8a820b8dc",
+    "skin-53e4dc76b3e5",
+    "skin-c1ded03e3025",
+    "skin-ee6dee51b1f5",
+    "skin-a5efcaeb15ee",
+    "skin-75edb16f0014",
+    "skin-ec2dd0814c74",
+    "skin-7b9cc6bc31ef",
+    "skin-c8ccc993ef98",
+    "skin-0571189c0ca3",
+    "skin-335f1a313262",
+    "skin-feae180c4968",
+    "skin-3da25779ee2d",
+    "skin-2c6b935bb4eb",
+    "skin-f3392bb443bc",
+    "skin-5f6eb8a4271e"
+   ]
+  },
+  {
+   "name": "Recoil Case",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XsnXwtmkJjSU91dh8bj35VTqVBP4io_frnMVu6b-avA-JqSSCjSWwuhz47U9TCzlxh9yt2WGnNqgIi-fbgUkWMNxFPlK7EdIJF6a2Q",
+   "price": 100,
+   "skins": [
+    "skin-f10cd3871578",
+    "skin-3a4cc2c7a86f",
+    "skin-459ac0342b48",
+    "skin-14669f15615e",
+    "skin-8300d759e7a9",
+    "skin-2a4119de0db9",
+    "skin-302f05527562",
+    "skin-35998e06d00e",
+    "skin-cf8d25d8a85c",
+    "skin-128166c2642e",
+    "skin-5f1071439b89",
+    "skin-e2b145a9faa7",
+    "skin-ab0f49fac59d",
+    "skin-6f81f65a9d91",
+    "skin-9acc418fe0ad",
+    "skin-de854ad43079",
+    "skin-be37abed2b4d"
+   ]
+  },
+  {
+   "name": "Revolution Case",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XsnXwtmkJjSU91dh8bj35VTqVBP4io_frnAVvfb6aqduc_TFVjTCxbx05OU4S3jilE9w4DzRnImtIy2Sa1JzDJEhRPlK7EcO4U8gfA",
+   "price": 100,
+   "skins": [
+    "skin-1f95db2031e4",
+    "skin-d42f9ca97ef6",
+    "skin-99526dbb85e6",
+    "skin-c36fdc469906",
+    "skin-1aba3ea9ecc5",
+    "skin-e4cd5a266934",
+    "skin-7815c7fae965",
+    "skin-e6a7543c4187",
+    "skin-d87f89df4191",
+    "skin-2f564d56b7ff",
+    "skin-db200bb3a1ef",
+    "skin-2e0afbc14204",
+    "skin-f1184959b60b",
+    "skin-05d5c801f287",
+    "skin-79472cd37595",
+    "skin-e5141cf036fa",
+    "skin-f04de3b20f62"
+   ]
+  },
+  {
+   "name": "Kilowatt Case",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XsnXwtmkJjSU91dh8bj35VTqVBP4io_frnEVvqf_a6VoIfGSXz7Hlbwg57QwSS_mxhl15jiGyN37c3_GZw91W8BwRflK7EfKsa2sfw",
+   "price": 100,
+   "skins": [
+    "skin-82dc98e09ba6",
+    "skin-b986a2456e28",
+    "skin-8d6879f0a2bc",
+    "skin-204c9ef36369",
+    "skin-2c04c0201892",
+    "skin-0e160542d6d4",
+    "skin-63c1d72b8501",
+    "skin-543d85d8ca60",
+    "skin-48f9126df040",
+    "skin-baa1adba3189",
+    "skin-d0653c0aaf2f",
+    "skin-c176fd51f6b9",
+    "skin-9eb2feb216c5",
+    "skin-80f2ee4e940f",
+    "skin-806137e84f73",
+    "skin-803657465fa6",
+    "skin-8c2ae17ac090"
    ]
   }
  ],
  "skins": [
   {
-   "id": "skin-bc677a3996cc",
-   "name": "Tec-9 | Isaac",
-   "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLlm5W5wiFO0Oara_1SIeOaB2qf19F6ueZhW2frlEpz6zyAy477dXrEagFxDcclRO4C5EK8wIa1Nem3s1TdiotNzCn5kGoXuYgN6W8t",
+   "id": "skin-b14c9f234bc5",
+   "name": "AK-47 | Vulcan",
+   "rarity": "rarity_ancient_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSMuWRDGKC_uJ_t-l9AXCxxEh14zjTztivci2ePQZ2W8NzTecD4BKwloLiYeqxtAOIj9gUyyngznQeF7I6QE8",
    "min_float": 0,
-   "max_float": 1
-  },
-  {
-   "id": "skin-6d203a8fcdb1",
-   "name": "SSG 08 | Slashed",
-   "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLijZGwpR1Y-s29e6M9eM-aA2qf0_p3vN5kSi26gBBp62XXyon_eHKXagYoC5ZwFLQNska7lIfiY-rgtVCN2IxExX_9h34buDErvbiGjEi-fQ",
-   "min_float": 0.15,
-   "max_float": 0.8
-  },
-  {
-   "id": "skin-011747eede4b",
-   "name": "Dual Berettas | Retribution",
-   "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XuWbwcuyMESA4Fdl-4nnpU7iQA3-kKnl8StP6ryvOqJpJqjACjbBkb93srg-Fn7ilBhysWXSyNarJSqUZlIpCMclTbMCrFDmxYRwJ9Kk",
-   "min_float": 0,
-   "max_float": 0.45
-  },
-  {
-   "id": "skin-b0c960e25016",
-   "name": "Galil AR | Kami",
-   "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2n5rp8SNJ0Pq3V6NsLPmfMWyRzOdJvOhuRz39wkl142uEwtqsJ3OealV1DZYmFuNZ4xTtx4HnZuPl4gaLjdpNnHqt3TQJsHjaThnzjg",
-   "min_float": 0,
-   "max_float": 0.6
-  },
-  {
-   "id": "skin-c98d2c843b36",
-   "name": "P90 | Desert Warfare",
-   "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XuWbwcuyMESA4Fdl-4nnpU7iQA3-kKnwpHIVvfOsPfI9dqDCWDDGkb4j5OU_Fy_kx0l1tj6DnoqseC2TP1cpAsF2QPlK7EcMYXqtDg",
-   "min_float": 0,
-   "max_float": 0.5
-  },
-  {
-   "id": "skin-84742fb07c2b",
-   "name": "CZ75-Auto | Poison Dart",
-   "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XuWbwcuyMESA4Fdl-4nnpU7iQA3-kKnj53UO7ryvaac0dKiVW2XBlrwmsuA6GH3hkE9062qEz9aoeCmVawchW8dwEe4MrFDmxWPDR_Ga",
-   "min_float": 0,
-   "max_float": 0.7
-  },
-  {
-   "id": "skin-6649e8ef90bf",
-   "name": "CZ75-Auto | Twist",
-   "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLyhMG1_B1a4s2pcbZsNPWsAm6Xyfo45bY7TXzjxk5w42XXn93_cnLFOFN1C5t0ROANsBLtx9ziNu6x4FHejpUFk3uH-TvaLw",
-   "min_float": 0,
-   "max_float": 1
-  },
-  {
-   "id": "skin-b0409a64842e",
-   "name": "P90 | Module",
-   "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLhx8bf_Cxk_f23aahvLPWWClicyOl-pK8_Sn_rwE1x5z6AyY6qeXmRb1cgWMNwR7Ff4Bm_m9y0Przq4A3b348Q02yg2QQMyM9M",
-   "min_float": 0,
-   "max_float": 0.35
-  },
-  {
-   "id": "skin-47c5420fd212",
-   "name": "P2000 | Pulse",
-   "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL5lYayrXIL0PG7V7Q_cKDDMXeFzf1zj-1gSCGn201wsTnRm9egcS7DaABxDZckQe5Ys0S6xtKxZO-wsQDbi9lMxSv-jS5XrnE8fJdFk9o",
-   "min_float": 0,
-   "max_float": 0.6
+   "max_float": 0.9
   },
   {
    "id": "skin-421b4d58b3c3",
@@ -222,68 +364,28 @@
    "max_float": 0.5
   },
   {
-   "id": "skin-c928639d51cb",
-   "name": "MAC-10 | Curse",
-   "rarity": "rarity_mythical_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XuWbwcuyMESA4Fdl-4nnpU7iQA3-kKnt_CEKv7yrP_I4dvXLWDLBk7Yis7ZqTHHrwktwtz7Sz4mtdHyUPAQpDpV5F-cLrFDmxRuwA7jf",
+   "id": "skin-6649e8ef90bf",
+   "name": "CZ75-Auto | Twist",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLyhMG1_B1a4s2pcbZsNPWsAm6Xyfo45bY7TXzjxk5w42XXn93_cnLFOFN1C5t0ROANsBLtx9ziNu6x4FHejpUFk3uH-TvaLw",
    "min_float": 0,
-   "max_float": 0.5
+   "max_float": 1
   },
   {
-   "id": "skin-817e4764952b",
-   "name": "XM1014 | Heaven Guard",
-   "rarity": "rarity_mythical_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLpk8ewrHZk7OeRcKk8cKHHMW-VwPhzvt5uWiihkSIrujqNjsH7cHLFPwd1WZsiFrJYuhC4lNTuNu3n5ASN3YxEniStjSMa6H45675UT-N7rZnbv6eE",
-   "min_float": 0.03,
-   "max_float": 0.5
+   "id": "skin-b0c960e25016",
+   "name": "Galil AR | Kami",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2n5rp8SNJ0Pq3V6NsLPmfMWyRzOdJvOhuRz39wkl142uEwtqsJ3OealV1DZYmFuNZ4xTtx4HnZuPl4gaLjdpNnHqt3TQJsHjaThnzjg",
+   "min_float": 0,
+   "max_float": 0.6
   },
   {
-   "id": "skin-148586fd3375",
-   "name": "MAC-10 | Tatter",
-   "rarity": "rarity_mythical_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8n5WxrR1Y-s2lZ7Z4MOSsAm6Xyfo4tbY7H3q1xRt152TWyt6tc3ifaVcmDppxReVethawlYHmNO6ztQbciJUFk3uxmhdQIQ",
+   "id": "skin-47c5420fd212",
+   "name": "P2000 | Pulse",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL5lYayrXIL0PG7V7Q_cKDDMXeFzf1zj-1gSCGn201wsTnRm9egcS7DaABxDZckQe5Ys0S6xtKxZO-wsQDbi9lMxSv-jS5XrnE8fJdFk9o",
    "min_float": 0,
-   "max_float": 0.5
-  },
-  {
-   "id": "skin-196d87753c91",
-   "name": "M4A1-S | Atomic Alloy",
-   "rarity": "rarity_legendary_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_GeMWrEwL87o95oQyW8jCIooTyLnYrGLSLANkI-D5d2FrENtRG7wNDvZe-3slfci9pFmHj8jSof6yZjtugEB6QtrKTXhxaBb-PhITXxPA",
-   "min_float": 0,
-   "max_float": 0.9
-  },
-  {
-   "id": "skin-bc6a17b8b04c",
-   "name": "SCAR-20 | Cyrex",
-   "rarity": "rarity_legendary_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLinZfyr3Jk7OeRe6dsMs-QF3WV2dF6ueZhW2fgzUR_52nUzYugICnCPVImApYkRO8NtkLtw4a1Nbzn7lSN2oITnCr5kGoXuXXxbesR",
-   "min_float": 0,
-   "max_float": 0.5
-  },
-  {
-   "id": "skin-a503e5d8d0b7",
-   "name": "USP-S | Orion",
-   "rarity": "rarity_legendary_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XuWbwcuyMESA4Fdl-4nnpU7iQA3-kKn17jJk_PuibapuJeLdWGLFwL8i4eVsFiqxxUt34jmHnoysJ3qVOAYgCJZwQrRb5EPul4XlYvSiuVIHgy4Xvg",
-   "min_float": 0,
-   "max_float": 0.5
-  },
-  {
-   "id": "skin-6fcc0ba62469",
-   "name": "USP-S | Caiman",
-   "rarity": "rarity_legendary_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLkjYbf7itX6vytbbZSI-WsBWaZzO94j-1gSCGn20t-4WyBn4mocC6XbVN0CMB2RLYMsUG5x9DgN-20tQSNiI1GzS2q3XtXrnE8NAiGp64",
-   "min_float": 0,
-   "max_float": 0.4
-  },
-  {
-   "id": "skin-b14c9f234bc5",
-   "name": "AK-47 | Vulcan",
-   "rarity": "rarity_ancient_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSMuWRDGKC_uJ_t-l9AXCxxEh14zjTztivci2ePQZ2W8NzTecD4BKwloLiYeqxtAOIj9gUyyngznQeF7I6QE8",
-   "min_float": 0,
-   "max_float": 0.9
+   "max_float": 0.6
   },
   {
    "id": "skin-e3516262b49a",
@@ -294,52 +396,76 @@
    "max_float": 0.7
   },
   {
+   "id": "skin-196d87753c91",
+   "name": "M4A1-S | Atomic Alloy",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_GeMWrEwL87o95oQyW8jCIooTyLnYrGLSLANkI-D5d2FrENtRG7wNDvZe-3slfci9pFmHj8jSof6yZjtugEB6QtrKTXhxaBb-PhITXxPA",
+   "min_float": 0,
+   "max_float": 0.9
+  },
+  {
+   "id": "skin-148586fd3375",
+   "name": "MAC-10 | Tatter",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8n5WxrR1Y-s2lZ7Z4MOSsAm6Xyfo4tbY7H3q1xRt152TWyt6tc3ifaVcmDppxReVethawlYHmNO6ztQbciJUFk3uxmhdQIQ",
+   "min_float": 0,
+   "max_float": 0.5
+  },
+  {
+   "id": "skin-b0409a64842e",
+   "name": "P90 | Module",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLhx8bf_Cxk_f23aahvLPWWClicyOl-pK8_Sn_rwE1x5z6AyY6qeXmRb1cgWMNwR7Ff4Bm_m9y0Przq4A3b348Q02yg2QQMyM9M",
+   "min_float": 0,
+   "max_float": 0.35
+  },
+  {
+   "id": "skin-bc6a17b8b04c",
+   "name": "SCAR-20 | Cyrex",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLinZfyr3Jk7OeRe6dsMs-QF3WV2dF6ueZhW2fgzUR_52nUzYugICnCPVImApYkRO8NtkLtw4a1Nbzn7lSN2oITnCr5kGoXuXXxbesR",
+   "min_float": 0,
+   "max_float": 0.5
+  },
+  {
+   "id": "skin-6d203a8fcdb1",
+   "name": "SSG 08 | Slashed",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLijZGwpR1Y-s29e6M9eM-aA2qf0_p3vN5kSi26gBBp62XXyon_eHKXagYoC5ZwFLQNska7lIfiY-rgtVCN2IxExX_9h34buDErvbiGjEi-fQ",
+   "min_float": 0.15,
+   "max_float": 0.8
+  },
+  {
+   "id": "skin-bc677a3996cc",
+   "name": "Tec-9 | Isaac",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLlm5W5wiFO0Oara_1SIeOaB2qf19F6ueZhW2frlEpz6zyAy477dXrEagFxDcclRO4C5EK8wIa1Nem3s1TdiotNzCn5kGoXuYgN6W8t",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-6fcc0ba62469",
+   "name": "USP-S | Caiman",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLkjYbf7itX6vytbbZSI-WsBWaZzO94j-1gSCGn20t-4WyBn4mocC6XbVN0CMB2RLYMsUG5x9DgN-20tQSNiI1GzS2q3XtXrnE8NAiGp64",
+   "min_float": 0,
+   "max_float": 0.4
+  },
+  {
+   "id": "skin-817e4764952b",
+   "name": "XM1014 | Heaven Guard",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLpk8ewrHZk7OeRcKk8cKHHMW-VwPhzvt5uWiihkSIrujqNjsH7cHLFPwd1WZsiFrJYuhC4lNTuNu3n5ASN3YxEniStjSMa6H45675UT-N7rZnbv6eE",
+   "min_float": 0.03,
+   "max_float": 0.5
+  },
+  {
    "id": "skin-ea4e27f0cd16",
    "name": "AK-47 | Elite Build",
    "rarity": "rarity_rare_weapon",
    "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSLfGAGmKC2NF6ueZhW2e2wh9y5GjTztirdSqfP1dyCpclR7FZ5xe9wNbhZei25FGPjokXxC2vkGoXuQLr5jvs",
    "min_float": 0,
    "max_float": 1
-  },
-  {
-   "id": "skin-0789e14af0b1",
-   "name": "MP7 | Armor Core",
-   "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8jsHf_DNk4uL5V7FhNOKSA2iUxPx4j-1gSCGn2xhw6zjSzYysICiUOgV0Cpd1TORe5BW9w922Nrux5gKLitpGz3irhnlXrnE866qixJk",
-   "min_float": 0,
-   "max_float": 0.5
-  },
-  {
-   "id": "skin-7698ea25d00a",
-   "name": "Desert Eagle | Bronze Deco",
-   "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk7v-RarZiLuqWMXSAwPx9vORWQyC0nQlp4zzdydqtJXuTOgZzW5F4QbNZ4UK7l9e1N-Pq5AeNj9hHmH783S9J6zErvbgcMfnnyA",
-   "min_float": 0,
-   "max_float": 0.46
-  },
-  {
-   "id": "skin-4b8851edb204",
-   "name": "P250 | Valence",
-   "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLhzMOwwiNK0OL8PfRSI_-dGmiF09F6ueZhW2fiwUx14zmDnNagcC-WagUkApslQuBYsUW_ktexPry3swPfiogTyyiqkGoXuQius2mt",
-   "min_float": 0,
-   "max_float": 0.8
-  },
-  {
-   "id": "skin-fd5699e808a0",
-   "name": "Negev | Man-o'-war",
-   "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL_m5Hl6x1a4s2gbaNoNs-UAmiC2NF6ueZhW2fikBh352vQyt-sI3mRbQ8lDJpxTLVfuxC5k4W0MLvm5VfeithHnij5kGoXuSdORNFb",
-   "min_float": 0.1,
-   "max_float": 0.2
-  },
-  {
-   "id": "skin-628ddc6f56d0",
-   "name": "Sawed-Off | Origami",
-   "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLin4Hl-S1d6c2tfZt-IeeWCmiWx9F5ouhuTiS6qhEutDWR1IutIyqSalBzWZQjQbUD4UaxltCzNuLgslTejYwTxSn2jCIc5n1jtbscEf1yxjZ09aw",
-   "min_float": 0,
-   "max_float": 0.55
   },
   {
    "id": "skin-c97e27944006",
@@ -350,14 +476,6 @@
    "max_float": 0.45
   },
   {
-   "id": "skin-fadb57cf0d51",
-   "name": "MAG-7 | Heat",
-   "rarity": "rarity_mythical_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8n5G3wiFO0P-vb_NSMvWXBmiE_uJ_t-l9AX7nzBsk623dm46odHmUbFd1Dcd2RbINtBXtkNDjMbzj5AGKjt4UyijgznQe8JftFTE",
-   "min_float": 0,
-   "max_float": 1
-  },
-  {
    "id": "skin-e2e874d00715",
    "name": "CZ75-Auto | Pole Position",
    "rarity": "rarity_mythical_weapon",
@@ -366,12 +484,20 @@
    "max_float": 0.7
   },
   {
-   "id": "skin-162f16955942",
-   "name": "UMP-45 | Grand Prix",
-   "rarity": "rarity_mythical_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLkk4a0qB1a4s27ZbRSMvGQC3WvzOtyufRkASjjxU1x42nVyo2rdnKQbA9xX5ohRrYMtBntmtW1N7zj5lDZgthFzC3gznQezoUeLLY",
-   "min_float": 0.25,
-   "max_float": 0.35
+   "id": "skin-7698ea25d00a",
+   "name": "Desert Eagle | Bronze Deco",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk7v-RarZiLuqWMXSAwPx9vORWQyC0nQlp4zzdydqtJXuTOgZzW5F4QbNZ4UK7l9e1N-Pq5AeNj9hHmH783S9J6zErvbgcMfnnyA",
+   "min_float": 0,
+   "max_float": 0.46
+  },
+  {
+   "id": "skin-4fa9c490db80",
+   "name": "FAMAS | Djinn",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL3n5vh7h1a_s2oaalsM8-ZB2me_uJ_t-l9AXzhwxt-5TiAzdmgd3yeaQ50DZRxEe5b4BXrm4HkPr7kslfcg9pCznjgznQepOOy8CM",
+   "min_float": 0,
+   "max_float": 1
   },
   {
    "id": "skin-b2a5203033ee",
@@ -390,14 +516,6 @@
    "max_float": 0.85
   },
   {
-   "id": "skin-4fa9c490db80",
-   "name": "FAMAS | Djinn",
-   "rarity": "rarity_legendary_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL3n5vh7h1a_s2oaalsM8-ZB2me_uJ_t-l9AXzhwxt-5TiAzdmgd3yeaQ50DZRxEe5b4BXrm4HkPr7kslfcg9pCznjgznQepOOy8CM",
-   "min_float": 0,
-   "max_float": 1
-  },
-  {
    "id": "skin-7b1351c2adba",
    "name": "M4A1-S | Hyper Beast",
    "rarity": "rarity_ancient_weapon",
@@ -414,12 +532,60 @@
    "max_float": 0.45
   },
   {
-   "id": "skin-839dad0ad981",
-   "name": "R8 Revolver | Crimson Web",
+   "id": "skin-fadb57cf0d51",
+   "name": "MAG-7 | Heat",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8n5G3wiFO0P-vb_NSMvWXBmiE_uJ_t-l9AX7nzBsk623dm46odHmUbFd1Dcd2RbINtBXtkNDjMbzj5AGKjt4UyijgznQe8JftFTE",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-0789e14af0b1",
+   "name": "MP7 | Armor Core",
    "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLjm4Dv8TRe_c2mcZt6JfKAMWuZxuZi_rdrHny2wkR_sDuHw4muJXuWOwZyAsdzTeNcu0S4ktfkP77htAOPiYlbjXKp8jg9HbM",
-   "min_float": 0.06,
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8jsHf_DNk4uL5V7FhNOKSA2iUxPx4j-1gSCGn2xhw6zjSzYysICiUOgV0Cpd1TORe5BW9w922Nrux5gKLitpGz3irhnlXrnE866qixJk",
+   "min_float": 0,
+   "max_float": 0.5
+  },
+  {
+   "id": "skin-fd5699e808a0",
+   "name": "Negev | Man-o'-war",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL_m5Hl6x1a4s2gbaNoNs-UAmiC2NF6ueZhW2fikBh352vQyt-sI3mRbQ8lDJpxTLVfuxC5k4W0MLvm5VfeithHnij5kGoXuSdORNFb",
+   "min_float": 0.1,
+   "max_float": 0.2
+  },
+  {
+   "id": "skin-4b8851edb204",
+   "name": "P250 | Valence",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLhzMOwwiNK0OL8PfRSI_-dGmiF09F6ueZhW2fiwUx14zmDnNagcC-WagUkApslQuBYsUW_ktexPry3swPfiogTyyiqkGoXuQius2mt",
+   "min_float": 0,
    "max_float": 0.8
+  },
+  {
+   "id": "skin-628ddc6f56d0",
+   "name": "Sawed-Off | Origami",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLin4Hl-S1d6c2tfZt-IeeWCmiWx9F5ouhuTiS6qhEutDWR1IutIyqSalBzWZQjQbUD4UaxltCzNuLgslTejYwTxSn2jCIc5n1jtbscEf1yxjZ09aw",
+   "min_float": 0,
+   "max_float": 0.55
+  },
+  {
+   "id": "skin-162f16955942",
+   "name": "UMP-45 | Grand Prix",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLkk4a0qB1a4s27ZbRSMvGQC3WvzOtyufRkASjjxU1x42nVyo2rdnKQbA9xX5ohRrYMtBntmtW1N7zj5lDZgthFzC3gznQezoUeLLY",
+   "min_float": 0.25,
+   "max_float": 0.35
+  },
+  {
+   "id": "skin-28b915dc6c9c",
+   "name": "AK-47 | Point Disarray",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSMP-aAHOvxedlsfN7TjCMmRQguynLnIz_dXnEbFcoDsNzQLMN40S7mte0Zuzl5gbY34JEnnr52ChA7ytisPFCD_Rw7udDlA",
+   "min_float": 0,
+   "max_float": 0.67
   },
   {
    "id": "skin-ea3ddb4cfeb4",
@@ -430,6 +596,14 @@
    "max_float": 0.8
   },
   {
+   "id": "skin-13af73ca7ca5",
+   "name": "PP-Bizon | Fuel Rod",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzl4zv8x1Y-s2sYb5iLs-dAX-Zzvtlj-1gSCGn2xkhsW7Rzt3_c3OePQElW8R3F7IJt0Lrl9e0ZO_r4wHZiINEyij323lXrnE8VjeQjNs",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
    "id": "skin-d19d99db7c52",
    "name": "Desert Eagle | Corinthian",
    "rarity": "rarity_rare_weapon",
@@ -438,12 +612,68 @@
    "max_float": 0.44
   },
   {
+   "id": "skin-ef297140e6ea",
+   "name": "Five-SeveN | Retrobution",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL3l4Dl7idN6vyRa7FSJvmFC3SV1-t4j_NsWzu8lwgzujKLpYPwJiPTcAByWJB4TOULsxS5wNfmPuzjtQHciYpHmCuqhypJvSlr4LsGBaEmr_bJz1aWW-JyGhc",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-b0c24d905a01",
+   "name": "G3SG1 | The Executioner",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2zYXnrB1Y-s2pO7dqcc-WFmKT1Pp_v-9sXRa_nBovp3PXmdyseC3DOFN1DJZ1TeIOtEKxmoG2PuKwsgOPgoxGzyr7jnhPvXlq_a9cBnGZIRC4",
+   "min_float": 0.14,
+   "max_float": 0.85
+  },
+  {
    "id": "skin-a2c3eeca40db",
    "name": "P2000 | Imperial",
    "rarity": "rarity_rare_weapon",
    "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL5lYayrXIL0POjV7Q_cKDDMW6d0etkueBlcDu2kSIrujqNjsGrJH6XPQ9xAsZ5FLIDtBG5mtfhY7nl4gGNiosTzH792ntOvC1stbsDT-N7ra_mVv2F",
    "min_float": 0,
    "max_float": 0.2
+  },
+  {
+   "id": "skin-4c83a4940ef3",
+   "name": "M4A4 | Royal Paladin",
+   "rarity": "rarity_ancient_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwiVI0P_6afBSMv-KD2uv0v9jufNscCW6khUz_W-Az9b8d3LFZ1AnDMAjR-4CsBO9xofhNL_q4wLWjogUzyn43SxM73x1o7FVNN3FvCs",
+   "min_float": 0,
+   "max_float": 0.8
+  },
+  {
+   "id": "skin-69c57b0e17a5",
+   "name": "Negev | Power Loader",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL_m5Hl6x1Y-s2gbaNoNs-aA3eRwvpJvOhuRz39lE914j-HyYmscHLBZ1J1X5NyEbYI5Be8k4DmYuzh4AGIgo0QzSqs3TQJsHgPf9N5RQ",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-d866f26d9587",
+   "name": "P90 | Shapewood",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLhx8bf_jdk_6v-V7dlIeCWGWifxdF6ueZhW2fglEtz6zjWyo2uJXKeaAF1ApZ2F7YN5BC_w9TjYbzg5VCNg9pEnHiskGoXuQsJgcHb",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-3d5660b8b090",
+   "name": "R8 Revolver | Fade",
+   "rarity": "rarity_ancient_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLjm4Dv8TRe_c2vaZtrIfSWMXWV1-F6puR7cCW6khUz_W2EnIuheSiVZgIgX8F3Ee9YthLuw9LjMePqswCL34kQzHj6iypPu351o7FV6jjqgC8",
+   "min_float": 0,
+   "max_float": 0.4
+  },
+  {
+   "id": "skin-839dad0ad981",
+   "name": "R8 Revolver | Crimson Web",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLjm4Dv8TRe_c2mcZt6JfKAMWuZxuZi_rdrHny2wkR_sDuHw4muJXuWOwZyAsdzTeNcu0S4ktfkP77htAOPiYlbjXKp8jg9HbM",
+   "min_float": 0.06,
+   "max_float": 0.8
   },
   {
    "id": "skin-e62659639aba",
@@ -460,30 +690,6 @@
    "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLinZfyr3Jk5-uRe6dsMqLDMW2Fz-l6tfNWQyC0nQlp5znXy9-vcXiWaA5yCMZ0ROUL5hXuwNfmY-_lsgSP2d0UzH-v3CtB7jErvbiWj5__Rg",
    "min_float": 0,
    "max_float": 0.5
-  },
-  {
-   "id": "skin-13af73ca7ca5",
-   "name": "PP-Bizon | Fuel Rod",
-   "rarity": "rarity_mythical_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzl4zv8x1Y-s2sYb5iLs-dAX-Zzvtlj-1gSCGn2xkhsW7Rzt3_c3OePQElW8R3F7IJt0Lrl9e0ZO_r4wHZiINEyij323lXrnE8VjeQjNs",
-   "min_float": 0,
-   "max_float": 1
-  },
-  {
-   "id": "skin-ef297140e6ea",
-   "name": "Five-SeveN | Retrobution",
-   "rarity": "rarity_mythical_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL3l4Dl7idN6vyRa7FSJvmFC3SV1-t4j_NsWzu8lwgzujKLpYPwJiPTcAByWJB4TOULsxS5wNfmPuzjtQHciYpHmCuqhypJvSlr4LsGBaEmr_bJz1aWW-JyGhc",
-   "min_float": 0,
-   "max_float": 1
-  },
-  {
-   "id": "skin-69c57b0e17a5",
-   "name": "Negev | Power Loader",
-   "rarity": "rarity_mythical_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL_m5Hl6x1Y-s2gbaNoNs-aA3eRwvpJvOhuRz39lE914j-HyYmscHLBZ1J1X5NyEbYI5Be8k4DmYuzh4AGIgo0QzSqs3TQJsHgPf9N5RQ",
-   "min_float": 0,
-   "max_float": 1
   },
   {
    "id": "skin-460926660df2",
@@ -510,44 +716,36 @@
    "max_float": 0.65
   },
   {
-   "id": "skin-28b915dc6c9c",
-   "name": "AK-47 | Point Disarray",
-   "rarity": "rarity_legendary_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSMP-aAHOvxedlsfN7TjCMmRQguynLnIz_dXnEbFcoDsNzQLMN40S7mte0Zuzl5gbY34JEnnr52ChA7ytisPFCD_Rw7udDlA",
+   "id": "skin-9a7c16468868",
+   "name": "AK-47 | Uncharted",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSIeqHC2SvzedxuPUnFnCwwBl_5D_Syon8dnyUaQUlD5oiQ7ECuxW7l920ZL-w4AfX2IlByTK-0H0PRM7cOA",
    "min_float": 0,
-   "max_float": 0.67
+   "max_float": 0.75
   },
   {
-   "id": "skin-b0c24d905a01",
-   "name": "G3SG1 | The Executioner",
+   "id": "skin-4280698b46ee",
+   "name": "AUG | Momentum",
    "rarity": "rarity_legendary_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2zYXnrB1Y-s2pO7dqcc-WFmKT1Pp_v-9sXRa_nBovp3PXmdyseC3DOFN1DJZ1TeIOtEKxmoG2PuKwsgOPgoxGzyr7jnhPvXlq_a9cBnGZIRC4",
-   "min_float": 0.14,
-   "max_float": 0.85
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwi5Hf_jdk7uepV6liLfWdGnKd_uJ_t-l9ASi2zUp042SBno6sICrFbFMnCZR5EedftkPqk9ayMr_j71fXjo8XmXrgznQeFjVtTWM",
+   "min_float": 0.05,
+   "max_float": 1
   },
   {
-   "id": "skin-d866f26d9587",
-   "name": "P90 | Shapewood",
-   "rarity": "rarity_legendary_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLhx8bf_jdk_6v-V7dlIeCWGWifxdF6ueZhW2fglEtz6zjWyo2uJXKeaAF1ApZ2F7YN5BC_w9TjYbzg5VCNg9pEnHiskGoXuQsJgcHb",
+   "id": "skin-d6cf8565026b",
+   "name": "AWP | Atheris",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_jdk7uW-V7JkMPWBMWuZxuZi_rZsS3zgzU8isW3dnIr6eHKfPVAhDpojEe9YsUW4xta1Nuzm5FDci4NbjXKpmWVQppo",
    "min_float": 0,
    "max_float": 1
   },
   {
-   "id": "skin-4c83a4940ef3",
-   "name": "M4A4 | Royal Paladin",
-   "rarity": "rarity_ancient_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwiVI0P_6afBSMv-KD2uv0v9jufNscCW6khUz_W-Az9b8d3LFZ1AnDMAjR-4CsBO9xofhNL_q4wLWjogUzyn43SxM73x1o7FVNN3FvCs",
+   "id": "skin-2a0e222beb58",
+   "name": "Desert Eagle | Light Rail",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk6OGRbKFsJ_yWMWKIztF6ueZhW2fhlhlw6m-GnNyvIiiXOwQoDMR2QbZe5hi5k9KxN-vhtFbciN1FnyqskGoXuU4JtHUo",
    "min_float": 0,
-   "max_float": 0.8
-  },
-  {
-   "id": "skin-3d5660b8b090",
-   "name": "R8 Revolver | Fade",
-   "rarity": "rarity_ancient_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLjm4Dv8TRe_c2vaZtrIfSWMXWV1-F6puR7cCW6khUz_W2EnIuheSiVZgIgX8F3Ee9YthLuw9LjMePqswCL34kQzHj6iypPu351o7FV6jjqgC8",
-   "min_float": 0,
-   "max_float": 0.4
+   "max_float": 0.9
   },
   {
    "id": "skin-c5816102c9ab",
@@ -558,12 +756,28 @@
    "max_float": 0.55
   },
   {
-   "id": "skin-9a7c16468868",
-   "name": "AK-47 | Uncharted",
+   "id": "skin-f971772d4996",
+   "name": "Five-SeveN | Angry Mob",
+   "rarity": "rarity_ancient_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL3l4Dl7idN6vyRa7FSJvmFC1iDxPhzvt5oQS6hjCIrujqNjsH_cy2RagUjA8BwR-de5hjskNflNrnqsgaLiYgRyyythitM7Hw-sekKT-N7rXEld5dH",
+   "min_float": 0,
+   "max_float": 0.7
+  },
+  {
+   "id": "skin-ea691ab700a8",
+   "name": "Galil AR | Akoben",
    "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSIeqHC2SvzedxuPUnFnCwwBl_5D_Syon8dnyUaQUlD5oiQ7ECuxW7l920ZL-w4AfX2IlByTK-0H0PRM7cOA",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2n5rp8SNJ0OG-V6NsLPmfMWabzuxzvt5lRi67gVMlt2_dzd6qcH2TOgN0CpIlE7Ve5hbukdW0MrixslPW2IgQzyv8jypI8G81tJzCUipD",
    "min_float": 0,
    "max_float": 0.75
+  },
+  {
+   "id": "skin-8c5b9b7ce9f2",
+   "name": "M4A4 | The Emperor",
+   "rarity": "rarity_ancient_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwiVI0P_6afBSJf2DC3Wf09F6ueZhW2exwBh_6m3dnt36InjDPQ4oXJt1TbJeshW_mtfjN-vrsgaKiokWy333kGoXuRj4z9Nd",
+   "min_float": 0,
+   "max_float": 0.8
   },
   {
    "id": "skin-1541026f04e1",
@@ -574,12 +788,12 @@
    "max_float": 1
   },
   {
-   "id": "skin-ea691ab700a8",
-   "name": "Galil AR | Akoben",
-   "rarity": "rarity_rare_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2n5rp8SNJ0OG-V6NsLPmfMWabzuxzvt5lRi67gVMlt2_dzd6qcH2TOgN0CpIlE7Ve5hbukdW0MrixslPW2IgQzyv8jypI8G81tJzCUipD",
+   "id": "skin-640691d10403",
+   "name": "MP5-SD | Gauss",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8jsPz-R1c_M2jePF-JM-SHXOCzuN3pOhqcCW6khUz_WzTzYmhJXuSaANzW8EkQ7JZ4BjsxtSzYezr5lbfidlEzC-vjnxK7ih1o7FVYPX5q0o",
    "min_float": 0,
-   "max_float": 0.75
+   "max_float": 1
   },
   {
    "id": "skin-5c41a3861543",
@@ -606,12 +820,12 @@
    "max_float": 0.75
   },
   {
-   "id": "skin-d6cf8565026b",
-   "name": "AWP | Atheris",
-   "rarity": "rarity_mythical_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_jdk7uW-V7JkMPWBMWuZxuZi_rZsS3zgzU8isW3dnIr6eHKfPVAhDpojEe9YsUW4xta1Nuzm5FDci4NbjXKpmWVQppo",
-   "min_float": 0,
-   "max_float": 1
+   "id": "skin-1a044032aec8",
+   "name": "R8 Revolver | Skull Crusher",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLjm4Dv8TRe_c2tfZt_JeacAnGV09F5oPF7Sjqgmg8YvjiBk5r0b3uSaQUiCsZ2E-EI5EKwldW2NOzqslffgopHxHj-jHxLvH4_tbwHWaQ7uvqApie1xz8",
+   "min_float": 0.25,
+   "max_float": 0.8
   },
   {
    "id": "skin-c310cd1bc7ff",
@@ -622,44 +836,12 @@
    "max_float": 0.8
   },
   {
-   "id": "skin-2a0e222beb58",
-   "name": "Desert Eagle | Light Rail",
-   "rarity": "rarity_mythical_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk6OGRbKFsJ_yWMWKIztF6ueZhW2fhlhlw6m-GnNyvIiiXOwQoDMR2QbZe5hi5k9KxN-vhtFbciN1FnyqskGoXuU4JtHUo",
-   "min_float": 0,
-   "max_float": 0.9
-  },
-  {
-   "id": "skin-640691d10403",
-   "name": "MP5-SD | Gauss",
-   "rarity": "rarity_mythical_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8jsPz-R1c_M2jePF-JM-SHXOCzuN3pOhqcCW6khUz_WzTzYmhJXuSaANzW8EkQ7JZ4BjsxtSzYezr5lbfidlEzC-vjnxK7ih1o7FVYPX5q0o",
-   "min_float": 0,
-   "max_float": 1
-  },
-  {
    "id": "skin-b720620ba156",
    "name": "UMP-45 | Moonrise",
    "rarity": "rarity_mythical_weapon",
    "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLkk4a0qB1a7s27ZbQ5dc-eAWie0-dltd56WiegkAkYvzSCkpu3IHzGbQFxCMByE7MJsxC6w9ayN-3ntgPf3YtGmX6tiyxM6X1pt-cCUr1lpPMz7bPahA",
    "min_float": 0,
    "max_float": 0.4
-  },
-  {
-   "id": "skin-1a044032aec8",
-   "name": "R8 Revolver | Skull Crusher",
-   "rarity": "rarity_legendary_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLjm4Dv8TRe_c2tfZt_JeacAnGV09F5oPF7Sjqgmg8YvjiBk5r0b3uSaQUiCsZ2E-EI5EKwldW2NOzqslffgopHxHj-jHxLvH4_tbwHWaQ7uvqApie1xz8",
-   "min_float": 0.25,
-   "max_float": 0.8
-  },
-  {
-   "id": "skin-4280698b46ee",
-   "name": "AUG | Momentum",
-   "rarity": "rarity_legendary_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwi5Hf_jdk7uepV6liLfWdGnKd_uJ_t-l9ASi2zUp042SBno6sICrFbFMnCZR5EedftkPqk9ayMr_j71fXjo8XmXrgznQeFjVtTWM",
-   "min_float": 0.05,
-   "max_float": 1
   },
   {
    "id": "skin-ee5f48068381",
@@ -670,20 +852,820 @@
    "max_float": 0.65
   },
   {
-   "id": "skin-f971772d4996",
-   "name": "Five-SeveN | Angry Mob",
+   "id": "skin-808553c51871",
+   "name": "AUG | Stymphalian",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwi5Hf-jFk7uepV7d5Of2DBmacyO94j-NgXS2gqhEutDWR1Iz6cnqXOA8mD5shTOEPuhm-moHlZLnj4gLWjdhEzimr2n8bvC5q4e8cEf1yYjdCpmM",
+   "min_float": 0,
+   "max_float": 0.63
+  },
+  {
+   "id": "skin-c41637779316",
+   "name": "AWP | Mortis",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf-jFk7uW-V6BoIeSbMWuZxuZi_rNtHiuwwRwismWEnNn8JymSZgUiDpd3Ru9ZsxG-xNy2NLzn41DWg41bjXKp5oOAt0A",
+   "min_float": 0,
+   "max_float": 0.64
+  },
+  {
+   "id": "skin-906fd7b3b38a",
+   "name": "PP-Bizon | Night Riot",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzl4zv8x1Y-s2sYb5iLs-BB2iE_uJ_t-l9AXqxzUQisWTWz9egc3KWbAJ0XJt5Q7YN5xnuxNDiN7iz4waLgtkWzS7gznQeDJdgNeg",
+   "min_float": 0,
+   "max_float": 0.8
+  },
+  {
+   "id": "skin-42a677e4f00a",
+   "name": "Five-SeveN | Flame Test",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL3l4Dl7idN6vyRb7dSJvmFC3SV1-t4j-lmWxahmhkYpTSKlortHifOOV5kFJt1FOVYsBC_lobmNe3q4AOK3dhDnimrhyoa7i9ssO4CU6F0rvWBiwvfcepqcNk1MwM",
+   "min_float": 0,
+   "max_float": 0.65
+  },
+  {
+   "id": "skin-52971a3886a2",
+   "name": "Glock-18 | Moonrise",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2kpnj9h1a7s2pZKtuK8_CVliF0-x3vt5kQCa9qhsipTiXpYPwJiPTcANzXJNyFOEMthXsktHhMLzl4FaK3toWn3iqhi9BvHw9su5UU6Zw-_bJz1aWcX-Jd_0",
+   "min_float": 0,
+   "max_float": 0.65
+  },
+  {
+   "id": "skin-87386812a8f9",
+   "name": "P2000 | Urban Hazard",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL5lYayrXIL0PG7V7Q_cKDDMXKCw-94j-loVSihkSIrujqNjsGsJXnFPw4gCcZ1TOIPt0LukoG2ZuqxtAXaj4sTzy6q3SpN7C9u6-YCT-N7rcTI-daA",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-e8144faeae9f",
+   "name": "M4A4 | Neo-Noir",
    "rarity": "rarity_ancient_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL3l4Dl7idN6vyRa7FSJvmFC1iDxPhzvt5oQS6hjCIrujqNjsH_cy2RagUjA8BwR-de5hjskNflNrnqsgaLiYgRyyythitM7Hw-sekKT-N7rXEld5dH",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwiFO0P_6afBSLvWcMWmfyPxJvOhuRz39wE1142vSztmvInvBOgV0W5R1FLYNuxW4wIbgNrmx4g2Kj4tMmCX93zQJsHgJr0dqFw",
+   "min_float": 0,
+   "max_float": 0.9
+  },
+  {
+   "id": "skin-f0063cb51e43",
+   "name": "MAG-7 | SWAG-7",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8n5G3wiNK0P-vb_NSM-eSCTCvzedxuPUnHirhkxhxtzvRzI38dnLEOlQnW5N1F-FZtRG6kYLvPu205ADaj40RnDK-0H0F4y2tgg",
+   "min_float": 0,
+   "max_float": 0.92
+  },
+  {
+   "id": "skin-d11a70424dd7",
+   "name": "MP7 | Bloodsport",
+   "rarity": "rarity_ancient_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8jsHf-jFk4uL5V6ZhL_-XHXef0_pJvOhuRz39lxsk4W3Ry96pIHrFOgElDZN2Q-9etUSwk4LnYu3h5wLejYwWxSr43zQJsHiIGMoJQA",
+   "min_float": 0,
+   "max_float": 0.65
+  },
+  {
+   "id": "skin-cbffebebb7f3",
+   "name": "MP9 | Black Sand",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8js_f_jdk4uL3V6ZhIfOYMXSRz-pJvOhuRz39xxsj5GWDn9z6d3rCOFV1CJpwTO4IsEG8x4WzPr6xtlTZ2YlEzX-vhzQJsHjCKAg7iw",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-58651a482529",
+   "name": "Negev | Lionfish",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL_m5Hl6x1I_82gbaNoNs-fB2iex-dluN5lRi67gVNx62XXzI74InPGbQMpDpMiRLMOsRG4lNXvPuritFeN3YpMzSSo2yhN8G81tOHyHega",
+   "min_float": 0,
+   "max_float": 0.55
+  },
+  {
+   "id": "skin-85bee1ae1898",
+   "name": "Nova | Wild Six",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL_kYDhwiVI0PyhfqVSIf6QBmiCyPpzj-1gSCGn20t-4jnUzI7_IHifblIpDJJzF7UP5kPpxtHgMu62tAPZjY4Ryn72hnlXrnE8sT3rGLc",
+   "min_float": 0,
+   "max_float": 0.8
+  },
+  {
+   "id": "skin-a70d55eb979d",
+   "name": "R8 Revolver | Grip",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLjm4Dv8TRe_c2pe5t_JeacAnGV09FiouRoSxa_nBovp3PTwt-hJH-WbFMnWJdwRuUPtEG7k93iN7uw4wLf2I9FxCr733hBvXxj_a9cBlQvB05B",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-cb5484f7948e",
+   "name": "SG 553 | Aloha",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLimcO1qx1I_829b_E-c8-SAmiYwNF6ueZhW2fjxE5x5W_SnNz8eXmQaVN2WJUmF7RZuhS8wYbiZeO04VPa3YlCmHr7kGoXuWs6bs2V",
+   "min_float": 0,
+   "max_float": 0.55
+  },
+  {
+   "id": "skin-a4ca18460f2c",
+   "name": "UMP-45 | Arctic Wolf",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLkk4a0qB1Y-s27ZbQ5dc-EBm6ExNFwse9ucCW6khUz_WiGzY6pJyjCZwN1A5p5Q-MCuxa7ldW0Ne3ntQHW2YpFmSv63S1B73t1o7FVFkKgM50",
+   "min_float": 0,
+   "max_float": 0.8
+  },
+  {
+   "id": "skin-3901933d5e47",
+   "name": "USP-S | Cortex",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLkjYbf7itX6vytbbZSI-WsG3SA_u1jpN5lRi67gVNz4G7Qm938cS_Da1AhXpB1EeVb4xm4mtDjN7vj4A3b2NpGyCr52i4Y8G81tMzdoYZ7",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-ae8080ca847c",
+   "name": "XM1014 | Oxide Blaze",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLpk8ewrHZk7OeRcKk8cKHHMWiIyOpzj-NlTjO2qhEutDWR1N-tJ3zDOFAoDZMhRrNbsUa_x9fuMrvrsgDW3YJGxHn22ixO6C9j5uscEf1ygXv9Ksw",
    "min_float": 0,
    "max_float": 0.7
   },
   {
-   "id": "skin-8c5b9b7ce9f2",
-   "name": "M4A4 | The Emperor",
+   "id": "skin-dfd42a079f44",
+   "name": "AK-47 | Legion of Anubis",
    "rarity": "rarity_ancient_weapon",
-   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwiVI0P_6afBSJf2DC3Wf09F6ueZhW2exwBh_6m3dnt36InjDPQ4oXJt1TbJeshW_mtfjN-vrsgaKiokWy333kGoXuRj4z9Nd",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSIf6GDG6D_uJ_t-l9AX_nzBhw4TvWwo6udC2QbgZyWcN2RuMP4xHrlYDnYezm7geP3d5FyH3gznQeY_Oe4QY",
+   "min_float": 0,
+   "max_float": 0.7
+  },
+  {
+   "id": "skin-aba458e888aa",
+   "name": "PP-Bizon | Runic",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzl4zv8x1c_M2sYb5iLs-bC2uc0-9_tOR7cCW6khUz_WiGm42pJXyUPwFzXJJxRrZf4xS7x4fvN7ix4gHX3o9HzX32hipBuyp1o7FVwd1bSh8",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-32a30647e564",
+   "name": "Desert Eagle | Printstream",
+   "rarity": "rarity_ancient_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk7OeRbKFsJ8-DHG6e1f1iouRoQha_nBovp3OGmdeqInyVP1V0XsYlRbEI50a5wNyzZr605AyI3t5MmCSohylAuC89_a9cBoMY9UkV",
    "min_float": 0,
    "max_float": 0.8
+  },
+  {
+   "id": "skin-736275bed39d",
+   "name": "Galil AR | Connexion",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2n5rp8SNJ0PW9V6NsLPmfMXeYzut4uflWQyC0nQlpt22Dzd_4cS7Db1NzDZYkQuIKsBW4xt3jPurq7gPag4oXnCqrhipB7TErvbi_0k78nw",
+   "min_float": 0,
+   "max_float": 0.8
+  },
+  {
+   "id": "skin-6e390882e9a0",
+   "name": "Glock-18 | Vogue",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2kpnj9h1Y-s2pZKtuK8-WF2KTzuBiseJ9cCW6khUz_T-GyNavdCqRawN1CMFwTOcO5hO7loXiY-zmsQKPi44QzHj22ikcvy11o7FVfFOBmfY",
+   "min_float": 0,
+   "max_float": 0.75
+  },
+  {
+   "id": "skin-d45805538999",
+   "name": "P2000 | Gnarled",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL5lYayrXIL0PO_V7Q_cKDDMWuf0vpJp-57Qy2MmRQguynLyt38dXjDaA5zC5YlQ-Nc5BG5k93mP-jhsVeKiY8XmSr5iy5J7C1s6_FCD_TbNBDIDw",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-1e9229953491",
+   "name": "M4A4 | Tooth Fairy",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwiFO0P_6afBSMeWWC2mWwOdkqd5lRi67gVN35WyDwtv8IC-RblVxCpchQLIOuhK8xNG2YbnktAXZjthFxCiohntP8G81tOVu8Qhw",
+   "min_float": 0,
+   "max_float": 0.73
+  },
+  {
+   "id": "skin-c16825526581",
+   "name": "MAC-10 | Allure",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8n5WxrR1Y-s2jaac8cM-aHWifz-B3j-1gSCGn209w626GnNuucC2SaFMiC8B3FuUJ5kW7wdPnZe7g7gyP2Y4Ry3_5hnlXrnE8RS4Y9Xw",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-0fd1ba0e61e0",
+   "name": "MAG-7 | Monster Call",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8n5G3wiFO0P-vb_NSLf-dHXOV09F1se1lcCW6khUz_WncmIz8JHmTa1JyApd5FLEMsES-kNDhM-3i5QKM2Y5AzSr9jngY6Cp1o7FV7cAHRyI",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-527de8ce168e",
+   "name": "MP5-SD | Kitbash",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8jsPz-R1c_M2jePF-JM-ED3SExOJ3vuVWQyy0lB4-jDGMnYftb32XZ1NyX5B5QuJcthi7k9K0Ye6zsQeP2IMRyiX4iSJLvC5q6-4HUaY7uvqAsG-atjE",
+   "min_float": 0,
+   "max_float": 0.8
+  },
+  {
+   "id": "skin-2c80164190d1",
+   "name": "Negev | Ultralight",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL_m5Hl6x1Y-s2gbaNoNs-GAnOCwOJ_t-l9cCW6khUz_WSAnNj_cX6VZlQlX8Z0TeVc4RG5w4ayM-2w5wzYidhGyXr-iC0f6Cl1o7FVuI8WfEM",
+   "min_float": 0,
+   "max_float": 0.79
+  },
+  {
+   "id": "skin-94b035806a51",
+   "name": "P250 | Cassette",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLhzMOwwiFO0OL8PfRSI_GAHWKE1etJvOhuRz39lkwltT7Ww4ugc3PGOwd0DpQkQbUPshbpm93lMuy25QGIjIwUn3_72DQJsHjyHnRH0Q",
+   "min_float": 0,
+   "max_float": 0.6
+  },
+  {
+   "id": "skin-7e9cf6e60b9f",
+   "name": "P90 | Freight",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLhx8bf-jFk_6v-V6diLuSSB2mV09F6ueZhW2fhk09ytjmDm4n8JHOebQEgCMAmQrEMuhi4k4W0MurntVHfid5GnC38kGoXuRB1lB54",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-d4fffad08ab6",
+   "name": "SG 553 | Ol' Rusty",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLimcO1qx1c_M29b_E4c8-BG3SE2NF6ueZhW2e3xxt35GzSw9_8J3yePFIpCMEiRrJZukO7x4exZLiw4AGLiNgRy32rkGoXuZqsEgp2",
+   "min_float": 0,
+   "max_float": 0.7
+  },
+  {
+   "id": "skin-4bcbe71aa61d",
+   "name": "SSG 08 | Mainframe 001",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLijZGwpR1Y-s29e6M9eM-eD26ex_x3veRWQyC0nQlptzjSntqgJS6Wbg5xDZVwTbUN5EO5ldWxYem04waP2IsUyX_5in4c6zErvbh54g-58w",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-609ca5fc7896",
+   "name": "Tec-9 | Brother",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLlm5W5wiVI0Oara_1SJ-WWHG6cze9JvOhuRz39xBsj4GmEyt-vIHjEbgJ2CsR2RONfu0K_lYXvZrjg4ADYg4wXzin42DQJsHgTPX1sbQ",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-daae504f859c",
+   "name": "XM1014 | Entombed",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLpk8ewrHZk7OeRcKk8cKHHMWad1OJzpN5rQzy2qhEutDWR1N-hI3yWbVRyD8YiEOVZ50TqmoKyZb7rtVfWgosQzX7-3X9K5yc4tr4cEf1yVvkijss",
+   "min_float": 0,
+   "max_float": 0.5
+  },
+  {
+   "id": "skin-405f5570d1f6",
+   "name": "AK-47 | Nightwish",
+   "rarity": "rarity_ancient_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSLvmUBnOHyP1-j-1gSCGn20glt2nXnt78cnKUbwN2XJp2R-ZbuxHqlNXlMLiw5AHc3toWnCur23hXrnE8p0T2bx4",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-10f8a820b8dc",
+   "name": "PP-Bizon | Space Cat",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzl4zv8x1Y-s2sYb5iLs-AHmaTxO13pN5lRi67gVN04jvcmYv6IHnGbw51XsYmQO5ftBG9xoexNrix4gPYjIJEzX_2iX9I8G81tOIzQC5J",
+   "min_float": 0,
+   "max_float": 0.67
+  },
+  {
+   "id": "skin-53e4dc76b3e5",
+   "name": "Dual Berettas | Melondrama",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL0kp_0-B1Y-s2rZK15JeOsDGKHwPxzj-1gSCGn20t_5TiBmdf9Jy-QaQIiW5F1E-BesxG9lIaxNuLj41He340Ryi79ii5XrnE8Xl7Qhlk",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-c1ded03e3025",
+   "name": "FAMAS | Rapid Eye Movement",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL3n5vh7h1c_M2oaalsM8-BD3eZxdFzqeR6cCW6khUz_WjRmN79JXmePABxDsB1QeZetxnqx9XhN-nk4A3f399CzX2qiCsa7yd1o7FVINiMH98",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-ee6dee51b1f5",
+   "name": "Five-SeveN | Scrawl",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL3l4Dl7idN6vyRa7FSJvmFC3SV1-t4j-BlXyGyqhIqtjqEpYPwJiPTcAInA5J0FO9csBSww4bhZruzswLcjIsXmCusjCsbuno_57tXUqB386HJz1aW2pI_m5Q",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-a5efcaeb15ee",
+   "name": "G3SG1 | Dream Glade",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2zYXnrB1Y-s2pO7dqcc-UAmaUxNF6ueZhW2e3wkl162TVmdqvd3mUPw9yDJZ4FOYJ4UKxkNfiNrvn4QCMjdlHmHj6kGoXub9gXKkW",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-75edb16f0014",
+   "name": "P2000 | Lifted Spirits",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL5lYayrXIL0PG7V7Q_K8-VAn6Zz-lJtPNsTiSMmRQguynLydatcHrEOgIhXJZxReINtRO7ltexZuiwtQPd34lFxXqqjisYun444fFCD_R1ajI6RQ",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-ec2dd0814c74",
+   "name": "M4A1-S | Night Terror",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_eAMWrEwL9lj-hnXCa-mxQmjDGMnYftby3FPFVxA5ZwRecOtUXuxtPiNL_jsQLc2NkTzS38jC5L7ydj5u8EUKo7uvqAgGSM4LM",
+   "min_float": 0,
+   "max_float": 0.7
+  },
+  {
+   "id": "skin-7b9cc6bc31ef",
+   "name": "MAC-10 | Ensnared",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8n5WxrR1Y-s2jaac8cM-DB3-ZxNF6ueZhW2fikB935ziGztj7JHyQbgIkWZsmFrJY4xTpwdOzP-Oz7laNj4lFyy2tkGoXudbL5uIf",
+   "min_float": 0,
+   "max_float": 0.9
+  },
+  {
+   "id": "skin-c8ccc993ef98",
+   "name": "MAG-7 | Foresight",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8n5G3wiFO0P-vb_NSMOKWCm6T1eFkj-1gSCGn2xgmsWvRm96seXOfbFMjXJR1R-NY4xjukNLlYurn4QeN3t5CmCT7jHxXrnE8UENGXls",
+   "min_float": 0,
+   "max_float": 0.7
+  },
+  {
+   "id": "skin-0571189c0ca3",
+   "name": "MP5-SD | Necro Jr.",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8jsPz-R1c_M2jePFSK_mXMWmVwvx5vu5kRiq8myIrujqNjsH8JXqXPVAhDZVyR7YO4ETrxtLvZbmxtAXfiIpCzHr5h3tB635j4-gCT-N7reJfmdfh",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-335f1a313262",
+   "name": "MP7 | Abyssal Apparition",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8jsHf_jdk4uL5V6JoIeKsAm6Xyfo45uc9GnnnzBh-5zzTw9n9I3mQPAEgD5YlFuIOthC6wNK1MeKwsgHeiZUFk3vcOiyhPQ",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-feae180c4968",
+   "name": "MP9 | Starlight Protector",
+   "rarity": "rarity_ancient_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8js_f-jFk4uL3V7d5IeKfB2CY1dF6ueZhW2flkUtztz_SzYypJSqRalUhDJNwQO4PsBXtx9HkN-K37w3bgohGmHn3kGoXuZ3lRdvF",
+   "min_float": 0,
+   "max_float": 0.8
+  },
+  {
+   "id": "skin-3da25779ee2d",
+   "name": "Sawed-Off | Spirit Board",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLin4Hl-S1d6c2tfZt-IeeWCmiWx9F5pehjTha_nBovp3OEyN-ocCmWPwYkCpoiE-QMt0bsxNbnNLm25waK345DyST23CpP5ytp_a9cBm4mGqdG",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-2c6b935bb4eb",
+   "name": "SCAR-20 | Poultrygeist",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLinZfyr3Jk_OKRe6dsMs-QBm6Tyut4tuhuRz2MmRQguynLno2pdnnGOw9xWcFwEbMCtkHsmoXuNe23tVGNiINCyyv6iylJuyZi5_FCD_Tlwp1EIg",
+   "min_float": 0,
+   "max_float": 0.57
+  },
+  {
+   "id": "skin-f3392bb443bc",
+   "name": "USP-S | Ticket to Hell",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLkjYbf7itX6vytbbZSI-WsG3SA_vp5j-lsQyWMmRQguynLzt_8JXiVOwF2AsF4R-ECshftltKxZe6x41CKjotExST8jn8f7ilr5PFCD_TZVvgG5g",
+   "min_float": 0,
+   "max_float": 0.76
+  },
+  {
+   "id": "skin-5f6eb8a4271e",
+   "name": "XM1014 | Zombie Offensive",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLpk8ewrHZk7v-RcKlSOv-eDG6V_uFwtuRnXCClkCIrujqNjsGqdnzEOFUjW5omROQNt0LuwNKyYeKwslfYiN0Qmyr83Hsd6iZj5esAT-N7rRccpDyZ",
+   "min_float": 0,
+   "max_float": 0.5
+  },
+  {
+   "id": "skin-f10cd3871578",
+   "name": "AK-47 | Ice Coaled",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSI_-UGm-Zz-llj-1gSCGn2x4l5z_RyNj6JXnEbgFzXMYjEOUIsBe5m9exP-zg4leMj4pGxXn7jCJXrnE84asPq_0",
+   "min_float": 0,
+   "max_float": 0.77
+  },
+  {
+   "id": "skin-3a4cc2c7a86f",
+   "name": "AWP | Chromatic Aberration",
+   "rarity": "rarity_ancient_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_jdk7uW-V6dlMv-eD1iAyOB9j-1gSCGn2x50tT_Tm9f4cXORPA4oWJckFOMLtha_x9e1Nu-35QfbjYtHyiythitXrnE8ylr09zg",
+   "min_float": 0,
+   "max_float": 0.7
+  },
+  {
+   "id": "skin-459ac0342b48",
+   "name": "Dual Berettas | Flora Carnivora",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL0kp_0-B1Y-s2qfaVhH_WfB3OV0tFzpuhlcC-_mg8mjDGMnYftbynGOA4lDZd4FOZYuxi6kdPvZuLrsgTW2IIQxXn7iSNJ6ic96-YCB_I7uvqA4cV5qzc",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-14669f15615e",
+   "name": "FAMAS | Meow 36",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL3n5vh7h1c_M2oaalsM8-QAXWA_uNzv_ZWQyC0nQlp6jvVztaudCnEbAUgDsckFOAJsBLtlN2yP7zqslGMiooXyCX43H8Y5zErvbiVlZtU7g",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-8300d759e7a9",
+   "name": "Galil AR | Destroyer",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2n5rp8SNJ0PG7V6NsLPmfMWOV0vpkv_hsXRa_nBovp3PWwougcHvBP1IpWJohEOdc5hLrwNTiZbjh7gbaithNnnqsjX4f7y8-_a9cBt1aCBEk",
+   "min_float": 0,
+   "max_float": 0.7
+  },
+  {
+   "id": "skin-2a4119de0db9",
+   "name": "Glock-18 | Winterized",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2kpnj9h1c_M2pZKtuK8-WAm6ExNF1sexmcCW6khUz_W6Azdn6eCrBalcjXJpzE7EO5xa_l4DuNu6ws1Hb2IgUn32si39B5y11o7FVC5qcAFg",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-302f05527562",
+   "name": "M249 | Downtown",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8zMK5wiFO0P_8PP1SJP-EAHGf1etJvOhuRz39wUh-5GuGz4mrJHuSbg4jWJp1FLINsRCxwdDuZezm7leK3d5GmSr_jTQJsHj3YwoNRA",
+   "min_float": 0,
+   "max_float": 0.65
+  },
+  {
+   "id": "skin-35998e06d00e",
+   "name": "M4A4 | Poly Mag",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwiFO0P_6afBSJfyaGmKv1e91pOhqTiWMmRQguynLzY2pIi2QawR0CpdwTOdeuhXrw9XjZeq04QLYjIlFxSz9hn9MvCw44vFCD_Q07cip4Q",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-cf8d25d8a85c",
+   "name": "MAC-10 | Monkeyflage",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8n5WxrR1Y-s2jaac8cM-eAWmbxPdwvOBuSha_nBovp3OBzdisJHPDaQ5xXpF2Ru4M5BTtlYHnYr7h5lbZg4gQzC_22ikfvSZt_a9cBiKJuAuZ",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-128166c2642e",
+   "name": "Negev | Drop Me",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL_m5Hl6x1Y-s2gbaNoNs-QAmKR09Flu_hWQyC0nQlpsDnVy4mpcSiQOlB2CJRxR-AK4BDrw4azN-225lfc2t0Tznr6iX4f6zErvbg1B8-kIw",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-5f1071439b89",
+   "name": "P250 | Visions",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLhzMOwwiVI0OL8PfRSNvmAB2ie0tF6ueZhW2fmzERx5jyHm4v_dXvGaQR2WJF2QrIMsxW_w9PvN-zhtgXXiokWn3_6kGoXuc_iGAKZ",
+   "min_float": 0,
+   "max_float": 0.7
+  },
+  {
+   "id": "skin-e2b145a9faa7",
+   "name": "P90 | Vent Rush",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLhx8bf-jFk_6v-V7BsLvefC2OvzedxuPUnTXywwElz52XXzIz4dn2RalcoC8FzQrJfsRe-moG0YeK2sQPZ3YpEmzK-0H18Z6zceQ",
+   "min_float": 0,
+   "max_float": 0.7
+  },
+  {
+   "id": "skin-ab0f49fac59d",
+   "name": "R8 Revolver | Crazy 8",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLjm4Dv8TRe_c2pe5t_JeacAnGV09FmpfN5QyyMkBEupzi6lob-KT-JZlJ0X5MhEOFcthO9wIHuZrng5A3XgotFmSv82ClAuHo46-wHU6p38rqX0V9gOeDH5A",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-6f81f65a9d91",
+   "name": "Sawed-Off | Kiss♥Love",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLin4Hl-S1d6c2tfZt-IeeWCmiWx9F9ufJ6QyalkCIrujqNjsGoI3-QZwZzD5F5TbUDsBi_xtW1NuqwsVaPjoxFmST93ClI6S1osuYDT-N7rb6xkGzX",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-9acc418fe0ad",
+   "name": "SG 553 | Dragon Tech",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLimcO1qx1Y-s29b_E4c8-QF2WV09FyouBuQCeMmRQguynLw9ygIHnGbgYlDpciEeBYsEPux9ThMuOz4ACLjY1FmX-viitMvCZp5_FCD_QeAJd5TA",
+   "min_float": 0,
+   "max_float": 0.7
+  },
+  {
+   "id": "skin-de854ad43079",
+   "name": "UMP-45 | Roadblock",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLkk4a0qB1c_M27ZbRSMv-SCmWczu19j-1gSCGn2xgi5GnWmdmodXyUbwUhA5RyF-FcthS8w4ayMrjgtAzX2t9Byir83HtXrnE8YWMltLM",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-be37abed2b4d",
+   "name": "USP-S | Printstream",
+   "rarity": "rarity_ancient_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLkjYbf7itX6vytbbZSI-WsG3SA_v5kue99XD2hkBwqjDGMnYftb3yUPFR0XsNyRrNc5kO5ltziMenr5lONj4kXyi2riywc7y9o5LtQAqQ7uvqAkScWnv4",
+   "min_float": 0,
+   "max_float": 0.85
+  },
+  {
+   "id": "skin-1f95db2031e4",
+   "name": "AK-47 | Head Shot",
+   "rarity": "rarity_ancient_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlV6xoIfSsHW-f1dF-v-1mcCW6khUz_TzRnNigd3-SOg4lAsF1QOQN4xS4wdHnMu-0swaMjIxExSSoiyof6ih1o7FVGHIdVhw",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-d42f9ca97ef6",
+   "name": "AWP | Duality",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf-jFk7uW-V6hkLfKcMXSewOVzj-1gSCGn20p_62-HnN7_cH-XblQjDZYhR-FZsETqmoXjYry2s1DX3d5AyyT62ipXrnE8bpg5yZk",
+   "min_float": 0,
+   "max_float": 0.8
+  },
+  {
+   "id": "skin-99526dbb85e6",
+   "name": "Glock-18 | Umbral Rabbit",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2kpnj9h1Y-s2pZKtuK8-eAWie_vx3suNgWxa_nBovp3PXyo76Ii_FPAQmDMYiTLYDthm_kdbmZry2slCLjoMQzC7_3y1J7nts_a9cBi_qumx0",
+   "min_float": 0,
+   "max_float": 0.75
+  },
+  {
+   "id": "skin-c36fdc469906",
+   "name": "P2000 | Wicked Sick",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL5lYayrXIL0PG7V7Q_cKDDMWOVwuJ_vuRWQyC0nQlp4jnTyNqodHyXOlQkDZtzF-UN4BjukYeyZuLn5Qbaj4NEzy3_3ywd5zErvbh-3lU8Iw",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-1aba3ea9ecc5",
+   "name": "M4A4 | Temukau",
+   "rarity": "rarity_ancient_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwiFO0P_6afBSNPWeG2yR1NF6ueZhW2ewlBtx5W6AmYv9JS6XaAV1CJEmTeUL4UTpxNzjZO3jtgaIjN9ExCuskGoXuRnyRhBA",
+   "min_float": 0,
+   "max_float": 0.8
+  },
+  {
+   "id": "skin-e4cd5a266934",
+   "name": "M4A1-S | Emphorosaur-S",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_OGMWrEwL9lj-dsSi26mxoYtS-AlJXgHifOOV5kFJt4F-8KukXtldyyMLjjtVOIjIsWzXj8iylJ5ig6tbsKV_ItqaaB3gHfcepq28_00F4",
+   "min_float": 0,
+   "max_float": 0.8
+  },
+  {
+   "id": "skin-7815c7fae965",
+   "name": "MAC-10 | Sakkaku",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8n5WxrR1Y-s2jaac8cM-AD2ybwOVjj-xsSyCmmFMk5mnRzdeqdSnCPVN2DpV3QeELtELrlIbiPrzqsVOMjdlBnySvjH5O8G81tOTP5a5f",
+   "min_float": 0.21,
+   "max_float": 0.79
+  },
+  {
+   "id": "skin-e6a7543c4187",
+   "name": "MAG-7 | Insomnia",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8n5G3wiFO0P-vb_NSKf6AAWqeyO9JvOhuRz39wh4k4TzUnN_9cC6WO1J2DJdyROcI4BC9x9XmN-vj71eN34xAzC33hzQJsHiziLtbUA",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-d87f89df4191",
+   "name": "MP5-SD | Liquidation",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8jsPz-R1Y-s2jePF-JM-CG26TytF6ufB8Ri2ygRQovQKJk4jxNWXBOgUmDsN5FrIM5xi4lIHgNe7q51Pdi4pGni-t2ntA5ids5LxRVPUj5OSJ2Kcl14st",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-2f564d56b7ff",
+   "name": "MP9 | Featherweight",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8js_f_jdk4uL3V7d4MPWBAm6XyfpJvOhuRz39wB9x6jncwtyvd3jBPw8gCJFwR7YItRW8kNK0P--27wLe391NzCyq3zQJsHiOu4WQDA",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-db200bb3a1ef",
+   "name": "P250 | Re.built",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLhzMOwwiFO0OL8PfRSMvWRG26c1dF6ueZhW2flkRh_sjjXmNb8cCnDPVUnW5ByQ-JZ5hG_xN3gZuPltAHegogWzH7-kGoXuSIylluX",
+   "min_float": 0,
+   "max_float": 0.9
+  },
+  {
+   "id": "skin-2e0afbc14204",
+   "name": "P90 | Neoqueen",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLhx8bf-jFk_6v-V6poL-GGC2Ke_uJ_t-l9ASyyxhl04zuDn4muInOXPAF2W5shQOAMs0G7xNfkZOuwswbej4JDnyvgznQe6S6_YqA",
+   "min_float": 0,
+   "max_float": 0.6
+  },
+  {
+   "id": "skin-f1184959b60b",
+   "name": "R8 Revolver | Banana Cannon",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLjm4Dv8TRe_c2pe5t_eM-RD2mRz-9JvOhuRz39kU4msjzdmd6peXKTOFd2DcchEOEP40btlt3lN7iz5FbeiNpFzi_83zQJsHgWY2btRg",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-05d5c801f287",
+   "name": "SCAR-20 | Fragments",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLinZfyr3Jk6OGRe6dsMs-VHGaXzOt4pPJWTSWylhYYvzSCkpu3dnmXbAZyX5pzQLQO4Ri_lIbgMOzktg2P3t8Uni32iHwc7i856r1UAL1lpPP6-FL_6g",
+   "min_float": 0,
+   "max_float": 0.78
+  },
+  {
+   "id": "skin-79472cd37595",
+   "name": "SG 553 | Cyberforce",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLimcO1qx1Y-s29b_E4c8-QF2WV0-h5ouJscCW6khUz_Wjdntr6Iy6WbgEjA5MlRedctxG5kNKyNbi3sgTfi9oUnyj9234b5n51o7FVairOMAY",
+   "min_float": 0,
+   "max_float": 0.9
+  },
+  {
+   "id": "skin-e5141cf036fa",
+   "name": "Tec-9 | Rebel",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLlm5W5wiFO0Oara_1SJuKWC2OfzNF6ueZhW2fgkU0k5GmBzIn6eHjBagBxDZMhReYN5hC5ldbgNb7jtFbfgt5Ey3_3kGoXuRiiuNrn",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-f04de3b20f62",
+   "name": "UMP-45 | Wild Child",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLkk4a0qB1Y-s27ZbRSI_yGGmSY_uV_s-pWQyC0nQlpt2iHmNyqd3KVOlB0D5YlTeZb5xjsx9PjZOjl4VCNgt1EnC77iSMf7jErvbhWyVIDbA",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-82dc98e09ba6",
+   "name": "AK-47 | Inheritance",
+   "rarity": "rarity_ancient_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiNQ0OKheqdoLPGaAFicyOl-pK8xGH_nwUt1sGrSz9ivcHKQOAcjXMYkRu5Yuxe4lYCyZOq25VSM2oMT02yg2UxBSEgA",
+   "min_float": 0,
+   "max_float": 0.797346
+  },
+  {
+   "id": "skin-b986a2456e28",
+   "name": "AWP | Chrome Cannon",
+   "rarity": "rarity_ancient_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_DVL0OarZbRoMvWXMWuZxuZi_uM6SXngxR5-smTXw4ugIi6RbVcpXsN1ELUDtxPrktOyNL7h4g2P2tpbjXKpKIbjbD4",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-8d6879f0a2bc",
+   "name": "Dual Berettas | Hideout",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL0kp_0-B1f-vOiV6ZoMvWHGmaD_uJzpOloQxa0hxQpjDGMnYftb3-WbQ92WcZ4EeFZs0TtxIfvZr_m7wXW2I0TySv93ywd5yxu5-0FAPE7uvqA-FxXgtE",
+   "min_float": 0,
+   "max_float": 0.698529
+  },
+  {
+   "id": "skin-204c9ef36369",
+   "name": "Five-SeveN | Hybrid",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL3l4Dl7idN6vyRbq17JeOWGGKe_uZvsvNgSxa_nBovp3OBmd6oJXyeaQ9yCsZxEOICsUO7kdK0Y-qxtFCN2YsQnCv7i39N7ixp_a9cBsh2vVQD",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-2c04c0201892",
+   "name": "Glock-18 | Block-18",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2kpnj9h1c4_2tY5tvMvmQBVidzuByouhoQRa_nBovp3PXzov9cyjDbwckXMMkF7IIthOwwNDmY-rq4AzfjItMyH_9iC0YuC04_a9cBk5_kH3q",
+   "min_float": 0,
+   "max_float": 0.671875
+  },
+  {
+   "id": "skin-0e160542d6d4",
+   "name": "M4A4 | Etch Lord",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwi8P7qaRe6psK_WRB3OV_uJ_t-l9AXjnw0Qh5GqGn9b_dH3Cbg4nCcAhRLIM4BW7mtXmM7jjtAXai40WmHngznQeK6EUrpc",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-63c1d72b8501",
+   "name": "M4A1-S | Black Lotus",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_3HDzaD_ux6seJicCW8gQg0jDGMnYftb3-eOgEpDcFyQuMMtRG8kIbhMuK051ba2IMQyH6r3yof5ilv4bwLWfU7uvqA7qRNHGA",
+   "min_float": 0,
+   "max_float": 0.7
+  },
+  {
+   "id": "skin-543d85d8ca60",
+   "name": "MAC-10 | Light Box",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8n5WxrR1W7vH_OJtkLPyGHW6fz9F6ueZhW2e2lBsk4WvXw974diiSblV1DMBxRrEJu0PrwNy1Mruw4gKK3d0TynmskGoXuUBgCcQQ",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-48f9126df040",
+   "name": "MP7 | Just Smile",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8jsHf8DIM0Pi7e7BSM_2aAmKvzedxuPUnHXrkzU4i4z-Dno6sci3BaQApDpN4R-cCthnqx4W2MunhtgCI3d0QmzK-0H0MYFOvtA",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-baa1adba3189",
+   "name": "Nova | Dark Sigil",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL_kYDhwixU-fORbLZsK_uSHFicyOl-pK8xG3q1lk0l4m2HmI6odXiRbwF1CJchQbEI4RK8kNPiMb-24A3W3YoX02yg2YjfpjSA",
+   "min_float": 0,
+   "max_float": 0.698529
+  },
+  {
+   "id": "skin-d0653c0aaf2f",
+   "name": "Sawed-Off | Analog Input",
+   "rarity": "rarity_mythical_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLin4Hl-S1d6c29abNoJP-VCFiXwONzot5lRi67gVN3tWTdyNipdCiQPwdxCJV2RuBY4xa_wILgMLu37leK3otMzHmo3H5J8G81tFoL-ETi",
+   "min_float": 0,
+   "max_float": 0.61886
+  },
+  {
+   "id": "skin-c176fd51f6b9",
+   "name": "SSG 08 | Dezastre",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLijZGwpR1I_PX-MJtpJeqSHXOCxNF6ueZhW2exwEp2tmmEw9epdCjCalQhX5ImQOZbtRixxNTgN-u24AHb2okTmX2vkGoXuacR7BX3",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-9eb2feb216c5",
+   "name": "Zeus x27 | Olympus",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLln4Xl7x1B6ue9V7BlNf6XC3WvxuFyj-1gSCGn2xl2sm7XnI6hdC-XPAcmXsF2RLIP4xbslty2NLvqswePjYlEySn33S9XrnE8cYTqlUY",
+   "min_float": 0,
+   "max_float": 0.67
+  },
+  {
+   "id": "skin-80f2ee4e940f",
+   "name": "Tec-9 | Slag",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLlm5W5wjZe7KuRYrFjK-mSHGOvxOBxue9sSju6mxoYvzSCkpu3eHPFZwMkWZBzR-cDsEbpm9DvY-yx51fajd8WyXn4hntBvX465OkBVL1lpPMDDuBGag",
+   "min_float": 0,
+   "max_float": 0.9
+  },
+  {
+   "id": "skin-806137e84f73",
+   "name": "UMP-45 | Motorized",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLkk4a0qB1O4uL6PZtsM-OWA2WcxOpJte9uRie2qhEutDWR1N2gcy7DalAhCMd3QucO5EPukN2yN-iw5QyN2IkRzSr6iXtO6StrsL0cEf1y62CUsqE",
+   "min_float": 0,
+   "max_float": 0.801418
+  },
+  {
+   "id": "skin-803657465fa6",
+   "name": "USP-S | Jawbreaker",
+   "rarity": "rarity_legendary_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLkjYbf7itX6vytbbZSNeODHViUzulxqd5lRi67gVMl62nUyd2scnOVPAcgA5J2TOFY5xLrlN22YbzgsQaI2IlHyiWojnwa8G81tErOD-_J",
+   "min_float": 0,
+   "max_float": 1
+  },
+  {
+   "id": "skin-8c2ae17ac090",
+   "name": "XM1014 | Irezumi",
+   "rarity": "rarity_rare_weapon",
+   "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLpk8ewrHZk9___OPU5H_mBC32FzOdJvOhuRz39k0h14juBztapc3-fPVIjWZomFucMtxe9m9zmNOjltQ2N2dgTnCr_3zQJsHjkNdtnHQ",
+   "min_float": 0,
+   "max_float": 0.799353
   }
  ]
 }

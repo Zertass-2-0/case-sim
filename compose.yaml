@@ -29,16 +29,35 @@ services:
       ADMIN_NICK: ${ADMIN_NICK:-admin}
       ADMIN_PASSWORD: ${ADMIN_PASSWORD:?set ADMIN_PASSWORD in .env}
       STARTING_BALANCE: ${STARTING_BALANCE:-1000}
+      DEMO_PASSWORD: ${DEMO_PASSWORD:-}   # optional: lets you log in as a seeded demo player
       APP_PORT: 3000
     ports:
-      - "${APP_PORT:-3000}:3000"
+      - "${APP_PORT:-3000}:3000"           # the API for Postman; the browser goes through the frontend
     networks:
-      - backend-net
+      - frontend-net                       # talks to the frontend ...
+      - backend-net                        # ... and to the database
     depends_on:
       db:
         condition: service_healthy        # start the backend only when Postgres accepts connections
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/api/health"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    ports:
+      - "${FRONTEND_PORT:-8080}:80"        # the site: open this one in the browser
+    networks:
+      - frontend-net                       # NOT in backend-net, so it can't reach the database at all
+    depends_on:
+      backend:
+        condition: service_healthy
 
 networks:
+  frontend-net:
   backend-net:
 
 volumes:

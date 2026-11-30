@@ -9,6 +9,13 @@ CREATE TABLE IF NOT EXISTS rarities (
     drop_weight  INTEGER NOT NULL CHECK (drop_weight > 0),
     base_price   INTEGER NOT NULL CHECK (base_price > 0)
 );
+-- Grades that never drop from our cases (e.g. agent grades) are reference rows: tier, drop_weight and
+-- base_price stay NULL instead of holding made-up numbers. ALTERs (not an edit of CREATE TABLE) so that
+-- a database created by an older version is upgraded too; running them again changes nothing.
+ALTER TABLE rarities ADD COLUMN IF NOT EXISTS item_type TEXT NOT NULL DEFAULT 'weapon';
+ALTER TABLE rarities ALTER COLUMN tier DROP NOT NULL;
+ALTER TABLE rarities ALTER COLUMN drop_weight DROP NOT NULL;
+ALTER TABLE rarities ALTER COLUMN base_price DROP NOT NULL;
 
 CREATE TABLE IF NOT EXISTS users (
     id             SERIAL PRIMARY KEY,
@@ -18,8 +25,20 @@ CREATE TABLE IF NOT EXISTS users (
     is_admin       BOOLEAN NOT NULL DEFAULT FALSE,
     created_at     TIMESTAMPTZ NOT NULL DEFAULT now()
 );
+-- raised on every password change: tokens issued before it stop working
+ALTER TABLE users ADD COLUMN IF NOT EXISTS token_version INTEGER NOT NULL DEFAULT 0;
+
 -- nicks are case-insensitive unique ("Bob" and "bob" are the same player)
 CREATE UNIQUE INDEX IF NOT EXISTS users_nick_lower_idx ON users (lower(nick));
+
+-- one-to-one: a user has exactly one profile. user_id is the primary key AND the foreign key,
+-- so the database itself makes a second profile for the same user impossible.
+CREATE TABLE IF NOT EXISTS user_profiles (
+    user_id     INTEGER PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+    bio         TEXT NOT NULL DEFAULT '' CHECK (char_length(bio) <= 500),
+    avatar_url  TEXT NOT NULL DEFAULT '' CHECK (char_length(avatar_url) <= 1000),
+    updated_at  TIMESTAMPTZ NOT NULL DEFAULT now()
+);
 
 CREATE TABLE IF NOT EXISTS skins (
     id          TEXT PRIMARY KEY,                  -- id from the open dataset, e.g. skin-bc677a3996cc
